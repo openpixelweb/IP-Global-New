@@ -409,7 +409,7 @@ const AboutUs: React.FC = () => {
             {/* HOW WE WORK */}
 
             <Link
-                to="/about/how-we-work"
+                to="/how-we-work"
                 className="ipgs-about-family-card"
             >
 
@@ -438,7 +438,7 @@ const AboutUs: React.FC = () => {
             {/* OUR TEAM */}
 
             <Link
-                to="/about/our-team"
+                to="/our-team"
                 className="ipgs-about-family-card"
             >
 
@@ -466,7 +466,7 @@ const AboutUs: React.FC = () => {
             {/* CULTURE */}
 
             <Link
-                to="/about/culture"
+                to="/culture"
                 className="ipgs-about-family-card"
             >
 
@@ -494,7 +494,7 @@ const AboutUs: React.FC = () => {
             {/* CAREERS */}
 
             <Link
-                to="/about/careers"
+                to="/careers"
                 className="ipgs-about-family-card"
             >
 
@@ -522,7 +522,7 @@ const AboutUs: React.FC = () => {
             {/* IPGS ACADEMY */}
 
             <Link
-                to="/about/ipgs-academy"
+                to="/ipgs-academy"
                 className="ipgs-about-family-card"
             >
 
@@ -550,7 +550,7 @@ const AboutUs: React.FC = () => {
             {/* CSR */}
 
             <Link
-                to="/about/csr"
+                to="/csr"
                 className="ipgs-about-family-card"
             >
 
