@@ -1,0 +1,1477 @@
+/* =========================================================
+   IPGS SERVICES PAGE
+========================================================= */
+
+.ipgs-services-page {
+    width: 100%;
+    overflow: hidden;
+    background: #FFFFFF;
+    color: #1C2B36;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.ipgs-services-page .container {
+    width: min(1290px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   REVEAL
+========================================================= */
+
+.ipgs-services-page [data-services-reveal] {
+    opacity: 0;
+
+    transform: translateY(28px);
+
+    transition:
+        opacity 0.65s ease var(--service-delay, 0ms),
+        transform 0.65s ease var(--service-delay, 0ms);
+}
+
+
+.ipgs-services-page [data-services-reveal].is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   SECTION LABEL
+========================================================= */
+
+.ipgs-services-label {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 20px;
+
+    color: #2F89B0;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    line-height: 1;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+}
+
+
+.ipgs-services-label > span {
+    width: 34px;
+    height: 2px;
+
+    display: inline-block;
+
+    background: #2F89B0;
+}
+
+
+.ipgs-services-label-light {
+    color: #5FB6D5;
+}
+
+
+.ipgs-services-label-light > span {
+    background: #5FB6D5;
+}
+
+
+/* =========================================================
+   INTRO
+========================================================= */
+
+.ipgs-services-intro {
+    position: relative;
+
+    padding: 105px 0;
+
+    background: #FFFFFF;
+}
+
+
+.ipgs-services-intro::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    right: 0;
+
+    width: 38%;
+    height: 100%;
+
+    background: #F5F8FA;
+
+    z-index: 0;
+}
+
+
+.ipgs-services-intro-layout {
+    position: relative;
+
+    z-index: 1;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.92fr)
+        minmax(0, 1.08fr);
+
+    align-items: center;
+
+    gap: 80px;
+}
+
+
+.ipgs-services-intro-copy {
+    max-width: 610px;
+}
+
+
+.ipgs-services-intro-copy > p {
+    margin: 0 0 34px;
+
+    color: #5F6E78;
+
+    font-size: 19px;
+
+    line-height: 1.78;
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON
+========================================================= */
+
+.ipgs-services-primary-btn {
+    width: fit-content;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 15px 22px;
+
+    background: #2F89B0;
+
+    color: #FFFFFF;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    line-height: 1.3;
+
+    text-decoration: none;
+
+    transition:
+        background 0.28s ease,
+        transform 0.28s ease,
+        box-shadow 0.28s ease;
+}
+
+
+.ipgs-services-primary-btn:hover {
+    background: #256F90;
+
+    color: #FFFFFF;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 14px 30px
+        rgba(47, 137, 176, 0.20);
+}
+
+
+.ipgs-services-primary-btn i {
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   INTRO IMAGE
+========================================================= */
+
+.ipgs-services-intro-visual {
+    position: relative;
+
+    min-height: 510px;
+}
+
+
+.ipgs-services-intro-visual img {
+    width: 100%;
+    height: 510px;
+
+    display: block;
+
+    object-fit: cover;
+}
+
+
+.ipgs-services-intro-visual::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(15, 30, 42, 0.04),
+            rgba(15, 30, 42, 0.28)
+        );
+
+    pointer-events: none;
+}
+
+
+.ipgs-services-intro-badge {
+    position: absolute;
+
+    z-index: 2;
+
+    left: -38px;
+    bottom: 35px;
+
+    max-width: 290px;
+
+    padding: 21px 23px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    background: #0F1E2A;
+
+    color: #FFFFFF;
+
+    box-shadow:
+        0 18px 45px
+        rgba(15, 30, 42, 0.20);
+}
+
+
+.ipgs-services-intro-badge > i {
+    width: 48px;
+    height: 48px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex: 0 0 48px;
+
+    background: #2F89B0;
+
+    font-size: 24px;
+}
+
+
+.ipgs-services-intro-badge strong,
+.ipgs-services-intro-badge span {
+    display: block;
+}
+
+
+.ipgs-services-intro-badge strong {
+    margin-bottom: 4px;
+
+    font-size: 15px;
+}
+
+
+.ipgs-services-intro-badge span {
+    color: rgba(255, 255, 255, 0.65);
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   SERVICES SECTION
+========================================================= */
+
+.ipgs-services-categories {
+    padding: 115px 0 125px;
+
+    background: #F5F8FA;
+}
+
+
+.ipgs-services-section-heading {
+    margin-bottom: 70px;
+}
+
+
+.ipgs-services-heading-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 0.85fr);
+
+    gap: 70px;
+
+    align-items: end;
+}
+
+
+.ipgs-services-heading-grid h2 {
+    max-width: 650px;
+
+    margin: 0;
+
+    color: #0F1E2A;
+
+    font-size: clamp(
+        38px,
+        4.3vw,
+        62px
+    );
+
+    font-weight: 700;
+
+    line-height: 1.04;
+
+    letter-spacing: -1.8px;
+}
+
+
+.ipgs-services-heading-grid > p {
+    margin: 0;
+
+    color: #5F6E78;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   CATEGORY LIST
+========================================================= */
+
+.ipgs-services-category-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 40px;
+}
+
+
+/* =========================================================
+   CATEGORY PANEL
+========================================================= */
+
+.ipgs-services-category {
+    display: grid;
+
+    grid-template-columns:
+        minmax(320px, 0.82fr)
+        minmax(0, 1.18fr);
+
+    min-height: 580px;
+
+    background: #FFFFFF;
+
+    border:
+        1px solid
+        #D9E7EE;
+
+    box-shadow:
+        0 16px 45px
+        rgba(15, 30, 42, 0.05);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+.ipgs-services-category:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 25px 60px
+        rgba(15, 30, 42, 0.09);
+}
+
+
+/* =========================================================
+   CATEGORY IMAGE
+========================================================= */
+
+.ipgs-services-category-image {
+    position: relative;
+
+    min-height: 100%;
+
+    overflow: hidden;
+
+    background: #0F1E2A;
+}
+
+
+.ipgs-services-category-image > img {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition:
+        transform 0.8s
+        cubic-bezier(
+            0.22,
+            0.61,
+            0.36,
+            1
+        );
+}
+
+
+.ipgs-services-category:hover
+.ipgs-services-category-image > img {
+    transform: scale(1.045);
+}
+
+
+.ipgs-services-category-image::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(15, 30, 42, 0.10)
+            15%,
+            rgba(15, 30, 42, 0.88)
+            100%
+        );
+}
+
+
+/* =========================================================
+   IMAGE OVERLAY
+========================================================= */
+
+.ipgs-services-category-image-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 2;
+
+    padding: 35px;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    color: #FFFFFF;
+}
+
+
+.ipgs-services-category-image-overlay small {
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: #A9D7E8;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+}
+
+
+.ipgs-services-category-image-overlay h3 {
+    max-width: 390px;
+
+    margin: 0;
+
+    color: #FFFFFF;
+
+    font-size: 39px;
+
+    font-weight: 700;
+
+    line-height: 1.08;
+
+    letter-spacing: -1px;
+}
+
+
+/* =========================================================
+   CATEGORY CONTENT
+========================================================= */
+
+.ipgs-services-category-content {
+    padding: 44px;
+}
+
+
+.ipgs-services-category-heading {
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    gap: 25px;
+
+    padding-bottom: 25px;
+
+    border-bottom:
+        1px solid
+        #D9E7EE;
+}
+
+
+.ipgs-services-category-kicker {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #2F89B0;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.4px;
+
+    text-transform: uppercase;
+}
+
+
+.ipgs-services-category-heading h3 {
+    margin: 0;
+
+    color: #0F1E2A;
+
+    font-size: 31px;
+
+    line-height: 1.15;
+}
+
+
+/* =========================================================
+   CATEGORY ARROW
+========================================================= */
+
+.ipgs-services-category-arrow {
+    width: 48px;
+    height: 48px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex: 0 0 48px;
+
+    border:
+        1px solid
+        #D9E7EE;
+
+    color: #0F1E2A;
+
+    font-size: 20px;
+
+    text-decoration: none;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+
+.ipgs-services-category-arrow:hover {
+    background: #2F89B0;
+
+    border-color: #2F89B0;
+
+    color: #FFFFFF;
+
+    transform: translateY(-3px);
+}
+
+
+.ipgs-services-category-description {
+    margin: 25px 0 30px;
+
+    color: #5F6E78;
+
+    font-size: 16px;
+
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   SUB SERVICES
+========================================================= */
+
+.ipgs-services-subservice-list {
+    border-top:
+        1px solid
+        #D9E7EE;
+}
+
+
+.ipgs-services-subservice {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        30px;
+
+    align-items: flex-start;
+
+    gap: 14px;
+
+    padding: 21px 0;
+
+    color: inherit;
+
+    text-decoration: none;
+
+    border-bottom:
+        1px solid
+        #D9E7EE;
+
+    transition:
+        padding-left 0.28s ease,
+        background 0.28s ease;
+}
+
+
+.ipgs-services-subservice:hover {
+    padding-left: 10px;
+
+    background: #F5F8FA;
+}
+
+
+.ipgs-services-subservice-copy h4 {
+    margin:
+        0
+        0
+        7px;
+
+    color: #0F1E2A;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    line-height: 1.3;
+}
+
+
+.ipgs-services-subservice-copy p {
+    margin: 0;
+
+    color: #5F6E78;
+
+    font-size: 14px;
+
+    line-height: 1.65;
+}
+
+
+.ipgs-services-subservice > i {
+    margin-top: 5px;
+
+    color: #2F89B0;
+
+    font-size: 19px;
+
+    transition:
+        transform 0.25s ease;
+}
+
+
+.ipgs-services-subservice:hover > i {
+    transform: translateX(5px);
+}
+
+
+/* =========================================================
+   CATEGORY BUTTON
+========================================================= */
+
+.ipgs-services-category-btn {
+    width: fit-content;
+
+    margin-top: 28px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding-bottom: 6px;
+
+    border-bottom:
+        1px solid
+        #2F89B0;
+
+    color: #2F89B0;
+
+    font-size: 14px;
+
+    font-weight: 800;
+
+    text-decoration: none;
+
+    transition:
+        color 0.25s ease,
+        gap 0.25s ease;
+}
+
+
+.ipgs-services-category-btn:hover {
+    gap: 15px;
+
+    color: #256F90;
+}
+
+
+/* =========================================================
+   ONE PARTNER
+========================================================= */
+
+.ipgs-services-partner {
+    position: relative;
+
+    padding: 120px 0;
+
+    overflow: hidden;
+
+    background: #0F1E2A;
+}
+
+
+.ipgs-services-partner::before {
+    content: "";
+
+    position: absolute;
+
+    top: -260px;
+    right: -200px;
+
+    width: 600px;
+    height: 600px;
+
+    border:
+        1px solid
+        rgba(95, 182, 213, 0.10);
+
+    border-radius: 50%;
+}
+
+
+.ipgs-services-partner::after {
+    content: "";
+
+    position: absolute;
+
+    top: -170px;
+    right: -110px;
+
+    width: 420px;
+    height: 420px;
+
+    border:
+        1px solid
+        rgba(95, 182, 213, 0.10);
+
+    border-radius: 50%;
+}
+
+
+.ipgs-services-partner .container {
+    position: relative;
+
+    z-index: 2;
+}
+
+
+.ipgs-services-partner-heading {
+    max-width: 1000px;
+
+    margin-bottom: 65px;
+}
+
+
+.ipgs-services-partner-heading h2 {
+    max-width: 900px;
+
+    margin:
+        0
+        0
+        30px;
+
+    color: #FFFFFF;
+
+    font-size: clamp(
+        38px,
+        4.2vw,
+        62px
+    );
+
+    line-height: 1.05;
+
+    letter-spacing: -1.7px;
+}
+
+
+.ipgs-services-partner-intro {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 45px;
+}
+
+
+.ipgs-services-partner-intro p {
+    margin: 0;
+
+    color:
+        rgba(255, 255, 255, 0.70);
+
+    font-size: 16px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   PARTNER CARDS
+========================================================= */
+
+.ipgs-services-partner-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 24px;
+}
+
+
+.ipgs-services-partner-card {
+    position: relative;
+
+    min-height: 330px;
+
+    padding: 38px;
+
+    overflow: hidden;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.12);
+
+    background:
+        rgba(255, 255, 255, 0.035);
+
+    transition:
+        transform 0.32s ease,
+        border-color 0.32s ease,
+        background 0.32s ease;
+}
+
+
+.ipgs-services-partner-card:hover {
+    transform: translateY(-5px);
+
+    border-color:
+        rgba(95, 182, 213, 0.55);
+
+    background:
+        rgba(95, 182, 213, 0.07);
+}
+
+
+.ipgs-services-partner-card-icon {
+    width: 62px;
+    height: 62px;
+
+    margin-bottom: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #2F89B0;
+
+    color: #FFFFFF;
+
+    font-size: 28px;
+}
+
+
+.ipgs-services-partner-card h3 {
+    max-width: 470px;
+
+    margin:
+        0
+        0
+        18px;
+
+    color: #FFFFFF;
+
+    font-size: 27px;
+
+    line-height: 1.2;
+}
+
+
+.ipgs-services-partner-card p {
+    margin: 0;
+
+    color:
+        rgba(255, 255, 255, 0.66);
+
+    font-size: 15px;
+
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   FINAL CTA
+========================================================= */
+
+.ipgs-services-final-cta {
+    position: relative;
+
+    padding: 105px 0;
+
+    overflow: hidden;
+
+    background: #EAF5FA;
+}
+
+
+.ipgs-services-final-layout {
+    position: relative;
+
+    z-index: 2;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        auto;
+
+    align-items: center;
+
+    gap: 80px;
+}
+
+
+.ipgs-services-final-copy {
+    max-width: 800px;
+}
+
+
+.ipgs-services-final-copy h2 {
+    margin:
+        0
+        0
+        22px;
+
+    color: #0F1E2A;
+
+    font-size: clamp(
+        38px,
+        4.2vw,
+        60px
+    );
+
+    line-height: 1.05;
+
+    letter-spacing: -1.6px;
+}
+
+
+.ipgs-services-final-copy p {
+    max-width: 730px;
+
+    margin: 0;
+
+    color: #5F6E78;
+
+    font-size: 17px;
+
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   CTA BUTTON
+========================================================= */
+
+.ipgs-services-final-btn {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 13px;
+
+    padding: 17px 25px;
+
+    background: #0F1E2A;
+
+    color: #FFFFFF;
+
+    font-size: 14px;
+
+    font-weight: 800;
+
+    text-decoration: none;
+
+    white-space: nowrap;
+
+    transition:
+        background 0.28s ease,
+        transform 0.28s ease,
+        box-shadow 0.28s ease;
+}
+
+
+.ipgs-services-final-btn:hover {
+    background: #2F89B0;
+
+    color: #FFFFFF;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 15px 32px
+        rgba(15, 30, 42, 0.15);
+}
+
+
+.ipgs-services-final-btn i {
+    transition:
+        transform 0.25s ease;
+}
+
+
+.ipgs-services-final-btn:hover i {
+    transform:
+        translate(
+            3px,
+            -3px
+        );
+}
+
+
+/* =========================================================
+   CTA DECORATION
+========================================================= */
+
+.ipgs-services-final-decoration {
+    position: absolute;
+
+    top: 50%;
+    right: -180px;
+
+    width: 500px;
+    height: 500px;
+
+    transform:
+        translateY(-50%);
+
+    pointer-events: none;
+}
+
+
+.ipgs-services-final-decoration span {
+    position: absolute;
+
+    inset: 0;
+
+    margin: auto;
+
+    border:
+        1px solid
+        rgba(47, 137, 176, 0.12);
+
+    border-radius: 50%;
+}
+
+
+.ipgs-services-final-decoration
+span:nth-child(2) {
+    width: 72%;
+    height: 72%;
+}
+
+
+.ipgs-services-final-decoration
+span:nth-child(3) {
+    width: 44%;
+    height: 44%;
+}
+
+
+/* =========================================================
+   LARGE LAPTOP
+========================================================= */
+
+@media (max-width: 1199px) {
+
+    .ipgs-services-intro-layout {
+        gap: 55px;
+    }
+
+
+    .ipgs-services-category {
+        grid-template-columns:
+            minmax(300px, 0.75fr)
+            minmax(0, 1.25fr);
+    }
+
+
+    .ipgs-services-category-content {
+        padding: 35px;
+    }
+
+
+    .ipgs-services-category-image-overlay h3 {
+        font-size: 34px;
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 991px) {
+
+    .ipgs-services-page .container {
+        width:
+            min(
+                100% - 36px,
+                760px
+            );
+    }
+
+
+    .ipgs-services-intro {
+        padding:
+            80px
+            0;
+    }
+
+
+    .ipgs-services-intro::before {
+        display: none;
+    }
+
+
+    .ipgs-services-intro-layout {
+        grid-template-columns: 1fr;
+
+        gap: 50px;
+    }
+
+
+    .ipgs-services-intro-copy {
+        max-width: 100%;
+    }
+
+
+    .ipgs-services-intro-visual {
+        min-height: 430px;
+    }
+
+
+    .ipgs-services-intro-visual img {
+        height: 430px;
+    }
+
+
+    .ipgs-services-intro-badge {
+        left: 25px;
+    }
+
+
+    .ipgs-services-categories {
+        padding:
+            90px
+            0;
+    }
+
+
+    .ipgs-services-heading-grid {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+
+    .ipgs-services-section-heading {
+        margin-bottom: 50px;
+    }
+
+
+    .ipgs-services-category {
+        grid-template-columns: 1fr;
+    }
+
+
+    .ipgs-services-category-image {
+        min-height: 420px;
+    }
+
+
+    .ipgs-services-category-content {
+        padding: 35px;
+    }
+
+
+    .ipgs-services-partner {
+        padding:
+            90px
+            0;
+    }
+
+
+    .ipgs-services-partner-intro,
+    .ipgs-services-partner-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .ipgs-services-final-layout {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+    }
+
+
+    .ipgs-services-final-action {
+        justify-self: start;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 575px) {
+
+    .ipgs-services-page .container {
+        width:
+            calc(
+                100% - 30px
+            );
+    }
+
+
+    .ipgs-services-intro {
+        padding:
+            65px
+            0;
+    }
+
+
+    .ipgs-services-intro-copy > p {
+        font-size: 16px;
+
+        line-height: 1.7;
+    }
+
+
+    .ipgs-services-intro-visual,
+    .ipgs-services-intro-visual img {
+        height: 340px;
+
+        min-height: 340px;
+    }
+
+
+    .ipgs-services-intro-badge {
+        left: 15px;
+        right: 15px;
+        bottom: 15px;
+
+        max-width: none;
+    }
+
+
+    .ipgs-services-categories {
+        padding:
+            70px
+            0;
+    }
+
+
+    .ipgs-services-heading-grid h2 {
+        font-size: 36px;
+    }
+
+
+    .ipgs-services-category-list {
+        gap: 28px;
+    }
+
+
+    .ipgs-services-category-image {
+        min-height: 330px;
+    }
+
+
+    .ipgs-services-category-image-overlay {
+        padding: 25px;
+    }
+
+
+    .ipgs-services-category-image-overlay h3 {
+        font-size: 30px;
+    }
+
+
+    .ipgs-services-category-content {
+        padding:
+            27px
+            23px;
+    }
+
+
+    .ipgs-services-category-heading h3 {
+        font-size: 26px;
+    }
+
+
+    .ipgs-services-category-arrow {
+        width: 43px;
+        height: 43px;
+
+        flex-basis: 43px;
+    }
+
+
+    .ipgs-services-subservice {
+        grid-template-columns:
+            minmax(0, 1fr);
+    }
+
+
+    .ipgs-services-subservice > i {
+        display: none;
+    }
+
+
+    .ipgs-services-subservice-copy h4 {
+        font-size: 17px;
+    }
+
+
+    .ipgs-services-partner {
+        padding:
+            75px
+            0;
+    }
+
+
+    .ipgs-services-partner-heading h2 {
+        font-size: 36px;
+    }
+
+
+    .ipgs-services-partner-card {
+        min-height: auto;
+
+        padding: 28px 24px;
+    }
+
+
+    .ipgs-services-partner-card-icon {
+        margin-bottom: 30px;
+    }
+
+
+    .ipgs-services-partner-card h3 {
+        font-size: 23px;
+    }
+
+
+    .ipgs-services-final-cta {
+        padding:
+            75px
+            0;
+    }
+
+
+    .ipgs-services-final-copy h2 {
+        font-size: 36px;
+    }
+
+
+    .ipgs-services-final-copy p {
+        font-size: 16px;
+    }
+
+
+    .ipgs-services-final-btn {
+        width: 100%;
+    }
+
+}

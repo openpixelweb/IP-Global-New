@@ -45,6 +45,7 @@ import ITManagedServices from "../pages/ITManagedServices.tsx";
 import ITHardwareDistribution from "../pages/ITHardwareDistribution.tsx";
 import Industries from "../pages/Industries.tsx";
 import IPGSBlog from "../pages/IPGSBlog.tsx";
+import Services from "../pages/Services.tsx";
 
 
 interface RouteType {
@@ -101,6 +102,7 @@ export const routesWithMainLayout1: RouteType[] = [
     { path: "/SingleProjects", element: <SingleProjects /> },
     { path: "/SingleProjects2", element: <SingleProjects2 /> },
     { path: "/Contact", element: <Contact /> },
+    { path: "/services", element: <Services /> },
 ];
 
 export const routesWithoutLayout: RouteType[] = [

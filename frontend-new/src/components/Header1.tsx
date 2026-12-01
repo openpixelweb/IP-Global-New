@@ -21,6 +21,82 @@ type MenuItem = {
 
 const menuItems: MenuItem[] = [
 
+    
+
+
+    // {
+    //     title: "Operational Technology",
+    //     link: "/operational-technology",
+    //     children: [
+    //         {
+    //             title: "Rail & Transport",
+    //             link: "/rail-transport",
+    //         },
+    //         {
+    //             title: "Energy, Oil & Gas",
+    //             link: "/energy-oil-gas",
+    //         },
+    //     ],
+    // },
+
+
+    // {
+    //     title: "Telecom Network Services",
+    //     link: "/telecom-network-services",
+    //     children: [
+    //         {
+    //             title: "Core Network",
+    //             link: "/core-network",
+    //         },
+    //         {
+    //             title: "RAN",
+    //             link: "/ran",
+    //         },
+    //         {
+    //             title: "Cybersecurity",
+    //             link: "/cybersecurity",
+    //         },
+    //         {
+    //             title: "IP Networks / Transmission",
+    //             link: "/ip-connectivity",
+    //         },
+    //     ],
+    // },
+
+
+    // {
+    //     title: "Enterprise IT Services",
+    //     link: "/enterprise-it-services",
+    //     children: [
+    //         {
+    //             title: "Infrastructure & Cloud",
+    //             link: "/infrastructure-cloud",
+    //         },
+    //         {
+    //             title: "Data Centre Services",
+    //             link: "/data-centre",
+    //         },
+    //         {
+    //             title: "IT Managed Services",
+    //             link: "/it-managed-services",
+    //         },
+    //         {
+    //             title: "Product Distribution & Aggregator",
+    //             link: "/distribution",
+    //         },
+    //     ],
+    // },
+
+
+    {
+        title: "Services",
+        link: "/services",
+    },
+
+    {
+        title: "Industries",
+        link: "/industries",
+    },
     {
         title: "About IPGS",
         link: "/AboutUs",
@@ -53,80 +129,10 @@ const menuItems: MenuItem[] = [
     },
 
 
-    {
-        title: "Operational Technology",
-        link: "/operational-technology",
-        children: [
-            {
-                title: "Rail & Transport",
-                link: "/rail-transport",
-            },
-            {
-                title: "Energy, Oil & Gas",
-                link: "/energy-oil-gas",
-            },
-        ],
-    },
-
-
-    {
-        title: "Telecom Network Services",
-        link: "/telecom-network-services",
-        children: [
-            {
-                title: "Core Network",
-                link: "/core-network",
-            },
-            {
-                title: "RAN",
-                link: "/ran",
-            },
-            {
-                title: "Cybersecurity",
-                link: "/cybersecurity",
-            },
-            {
-                title: "IP Networks / Transmission",
-                link: "/ip-connectivity",
-            },
-        ],
-    },
-
-
-    {
-        title: "Enterprise IT Services",
-        link: "/enterprise-it-services",
-        children: [
-            {
-                title: "Infrastructure & Cloud",
-                link: "/infrastructure-cloud",
-            },
-            {
-                title: "Data Centre Services",
-                link: "/data-centre",
-            },
-            {
-                title: "IT Managed Services",
-                link: "/it-managed-services",
-            },
-            {
-                title: "Product Distribution & Aggregator",
-                link: "/distribution",
-            },
-        ],
-    },
-
-
-    {
-        title: "Industries",
-        link: "/industries",
-    },
-
-
-    {
-        title: "Blog",
-        link: "/blog",
-    },
+    // {
+    //     title: "Blog",
+    //     link: "/blog",
+    // },
 
 ];
 
