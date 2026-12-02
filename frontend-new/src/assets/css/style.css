@@ -14494,9 +14494,8 @@ a.ipgs-new-footer-contact-item:hover
 .ipgs-new-footer-bottom p {
     margin: 0;
 
-    color: rgba(255, 255, 255, 0.45);
-
-    font-size: 12px;
+color: rgb(255 255 255);
+    font-size: 16px;
 }
 
 
@@ -19114,7 +19113,7 @@ a.ipgs-new-footer-contact-item:hover
 
     color: #FFFFFF;
 
-    font-size: 14px;
+    font-size: 18px;
 
     font-weight: 600;
 
@@ -19926,4 +19925,13 @@ span:nth-child(3) {
         padding: 20px;
     }
 
+}
+.ipgs-new-footer-bottom-right a:hover {
+    color: #2f89b0;
+}
+
+.ipgs-new-footer-bottom-right a {
+    color: #ffff;
+    font-size: 17px;
+    margin: 10px;
 }

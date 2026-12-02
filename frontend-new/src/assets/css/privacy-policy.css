@@ -1,0 +1,854 @@
+/* =========================================================
+   PRIVACY POLICY
+========================================================= */
+
+.ipgs-privacy-page {
+    width: 100%;
+    overflow: hidden;
+
+    background: #FFFFFF;
+
+    color: #1C2B36;
+}
+
+
+.ipgs-privacy-page .container {
+    width: min(1290px, calc(100% - 48px));
+
+    margin: 0 auto;
+}
+
+
+.ipgs-privacy-page section[id] {
+    scroll-margin-top: 115px;
+}
+
+
+/* =========================================================
+   REVEAL
+========================================================= */
+
+.ipgs-privacy-page [data-privacy-reveal] {
+    opacity: 0;
+
+    transform: translateY(22px);
+
+    transition:
+        opacity 0.65s ease,
+        transform 0.65s ease;
+}
+
+
+.ipgs-privacy-page [data-privacy-reveal].is-visible {
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   MAIN
+========================================================= */
+
+.ipgs-privacy-main {
+    padding: 90px 0 120px;
+
+    background: #FFFFFF;
+}
+
+
+.ipgs-privacy-layout {
+    display: grid;
+
+    grid-template-columns:
+        260px
+        minmax(0, 1fr);
+
+    align-items: start;
+
+    gap: 75px;
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.ipgs-privacy-sidebar-inner {
+    position: sticky;
+
+    top: 115px;
+
+    padding: 25px 22px;
+
+    background: #F5F8FA;
+
+    border: 1px solid #D9E7EE;
+}
+
+
+.ipgs-privacy-sidebar-title {
+    display: block;
+
+    margin-bottom: 20px;
+
+    padding-bottom: 13px;
+
+    border-bottom: 1px solid #D9E7EE;
+
+    color: #0F1E2A;
+
+    font-size: 14px;
+
+    font-weight: 800;
+}
+
+
+.ipgs-privacy-sidebar nav {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+
+.ipgs-privacy-sidebar nav a {
+    position: relative;
+
+    padding: 9px 8px 9px 15px;
+
+    color: #5F6E78;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    line-height: 1.45;
+
+    text-decoration: none;
+
+    transition:
+        color 0.25s ease,
+        background 0.25s ease,
+        padding-left 0.25s ease;
+}
+
+
+.ipgs-privacy-sidebar nav a::before {
+    content: "";
+
+    position: absolute;
+
+    top: 50%;
+    left: 0;
+
+    width: 4px;
+    height: 4px;
+
+    border-radius: 50%;
+
+    background: #A9D7E8;
+
+    transform: translateY(-50%);
+}
+
+
+.ipgs-privacy-sidebar nav a:hover {
+    padding-left: 20px;
+
+    background: #EAF5FA;
+
+    color: #2F89B0;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.ipgs-privacy-content {
+    min-width: 0;
+}
+
+
+.ipgs-privacy-block {
+    padding-bottom: 52px;
+
+    margin-bottom: 52px;
+
+    border-bottom: 1px solid #D9E7EE;
+}
+
+
+.ipgs-privacy-block:last-child {
+    margin-bottom: 0;
+}
+
+
+.ipgs-privacy-block h1 {
+    margin: 0 0 22px;
+
+    color: #0F1E2A;
+
+    font-size: clamp(38px, 4vw, 55px);
+
+    line-height: 1.08;
+
+    letter-spacing: -1.4px;
+}
+
+
+.ipgs-privacy-block h2 {
+    max-width: 850px;
+
+    margin: 0 0 24px;
+
+    color: #0F1E2A;
+
+    font-size: clamp(27px, 3vw, 38px);
+
+    line-height: 1.18;
+
+    letter-spacing: -0.8px;
+}
+
+
+.ipgs-privacy-block > p,
+.ipgs-privacy-subsection > p,
+.ipgs-privacy-cards p,
+.ipgs-privacy-region-grid p {
+    max-width: 900px;
+
+    margin: 0 0 18px;
+
+    color: #5F6E78;
+
+    font-size: 15px;
+
+    line-height: 1.85;
+}
+
+
+.ipgs-privacy-lead {
+    color: #1C2B36 !important;
+
+    font-size: 18px !important;
+}
+
+
+/* =========================================================
+   LAST UPDATED
+========================================================= */
+
+.ipgs-privacy-updated {
+    width: fit-content;
+
+    margin-top: 27px;
+
+    padding: 12px 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    background: #F5F8FA;
+
+    border: 1px solid #D9E7EE;
+
+    color: #5F6E78;
+
+    font-size: 13px;
+}
+
+
+.ipgs-privacy-updated i {
+    color: #2F89B0;
+
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   LINKS
+========================================================= */
+
+.ipgs-privacy-content a {
+    color: #2F89B0;
+
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+
+.ipgs-privacy-content a:hover {
+    color: #256F90;
+}
+
+
+/* =========================================================
+   LISTS
+========================================================= */
+
+.ipgs-privacy-block ul {
+    margin: 24px 0;
+
+    padding: 0;
+
+    list-style: none;
+}
+
+
+.ipgs-privacy-block ul li {
+    position: relative;
+
+    margin-bottom: 10px;
+
+    padding: 13px 16px 13px 42px;
+
+    background: #F5F8FA;
+
+    border-left: 2px solid #D9E7EE;
+
+    color: #5F6E78;
+
+    font-size: 14px;
+
+    line-height: 1.65;
+}
+
+
+.ipgs-privacy-block ul li::before {
+    content: "\2713";
+
+    position: absolute;
+
+    top: 13px;
+    left: 16px;
+
+    color: #2F89B0;
+
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   SUBSECTIONS
+========================================================= */
+
+.ipgs-privacy-subsection {
+    margin-top: 28px;
+
+    padding: 26px;
+
+    background: #F5F8FA;
+
+    border-left: 3px solid #2F89B0;
+}
+
+
+.ipgs-privacy-subsection h3 {
+    margin: 0 0 16px;
+
+    color: #0F1E2A;
+
+    font-size: 20px;
+
+    line-height: 1.35;
+}
+
+
+.ipgs-privacy-subsection ul li {
+    background: #FFFFFF;
+}
+
+
+/* =========================================================
+   USE DATA CARDS
+========================================================= */
+
+.ipgs-privacy-cards {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+
+    margin: 30px 0;
+}
+
+
+.ipgs-privacy-cards article {
+    padding: 28px;
+
+    background: #F5F8FA;
+
+    border: 1px solid #D9E7EE;
+}
+
+
+.ipgs-privacy-card-icon {
+    width: 52px;
+    height: 52px;
+
+    margin-bottom: 21px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #EAF5FA;
+
+    color: #2F89B0;
+
+    font-size: 24px;
+}
+
+
+.ipgs-privacy-cards h3 {
+    margin: 0 0 13px;
+
+    color: #0F1E2A;
+
+    font-size: 20px;
+}
+
+
+/* =========================================================
+   REGION GRID
+========================================================= */
+
+.ipgs-privacy-region-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+
+    margin-top: 30px;
+}
+
+
+.ipgs-privacy-region-grid article {
+    padding: 25px;
+
+    background: #F5F8FA;
+
+    border: 1px solid #D9E7EE;
+}
+
+
+.ipgs-privacy-region-grid h3 {
+    margin: 0 0 14px;
+
+    color: #0F1E2A;
+
+    font-size: 19px;
+}
+
+
+/* =========================================================
+   COOKIE TABLE
+========================================================= */
+
+.ipgs-cookie-table-wrap {
+    width: 100%;
+
+    overflow-x: auto;
+
+    margin-top: 24px;
+
+    background: #FFFFFF;
+
+    border: 1px solid #D9E7EE;
+}
+
+
+.ipgs-cookie-table {
+    width: 100%;
+
+    min-width: 850px;
+
+    border-collapse: collapse;
+}
+
+
+.ipgs-cookie-table th,
+.ipgs-cookie-table td {
+    padding: 16px;
+
+    text-align: left;
+
+    vertical-align: top;
+
+    border-right: 1px solid #D9E7EE;
+
+    border-bottom: 1px solid #D9E7EE;
+}
+
+
+.ipgs-cookie-table th:last-child,
+.ipgs-cookie-table td:last-child {
+    border-right: 0;
+}
+
+
+.ipgs-cookie-table th {
+    background: #0F1E2A;
+
+    color: #FFFFFF;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    line-height: 1.5;
+}
+
+
+.ipgs-cookie-table td {
+    color: #5F6E78;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+
+.ipgs-cookie-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+
+.ipgs-cookie-table tbody tr:hover td {
+    background: #EAF5FA;
+}
+
+
+.ipgs-cookie-table strong {
+    color: #0F1E2A;
+}
+
+
+/* =========================================================
+   CTA LABEL
+========================================================= */
+
+.ipgs-privacy-label {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 18px;
+
+    color: #A9D7E8;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.4px;
+
+    text-transform: uppercase;
+}
+
+
+.ipgs-privacy-label span {
+    width: 32px;
+    height: 2px;
+
+    background: #5FB6D5;
+}
+
+
+/* =========================================================
+   CTA
+========================================================= */
+
+.ipgs-privacy-cta {
+    position: relative;
+
+    padding: 95px 0;
+
+    overflow: hidden;
+
+    background: #0F1E2A;
+}
+
+
+.ipgs-privacy-cta .container {
+    position: relative;
+
+    z-index: 2;
+}
+
+
+.ipgs-privacy-cta-layout {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        auto;
+
+    align-items: center;
+
+    gap: 70px;
+}
+
+
+.ipgs-privacy-cta-content {
+    max-width: 780px;
+}
+
+
+.ipgs-privacy-cta-content h2 {
+    margin: 0 0 20px;
+
+    color: #FFFFFF;
+
+    font-size: clamp(36px, 4vw, 55px);
+
+    line-height: 1.08;
+
+    letter-spacing: -1.4px;
+}
+
+
+.ipgs-privacy-cta-content p {
+    margin: 0;
+
+    color: rgba(255, 255, 255, 0.7);
+
+    font-size: 16px;
+
+    line-height: 1.75;
+}
+
+
+.ipgs-privacy-cta-content p a {
+    color: #A9D7E8;
+
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   CTA BUTTON
+========================================================= */
+
+.ipgs-privacy-cta-btn {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    padding: 17px 26px;
+
+    background: #2F89B0;
+
+    color: #FFFFFF;
+
+    font-size: 14px;
+
+    font-weight: 800;
+
+    text-decoration: none;
+
+    white-space: nowrap;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+.ipgs-privacy-cta-btn:hover {
+    background: #256F90;
+
+    color: #FFFFFF;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================================
+   CTA DECORATION
+========================================================= */
+
+.ipgs-privacy-cta-decoration {
+    position: absolute;
+
+    top: 50%;
+    right: -180px;
+
+    width: 500px;
+    height: 500px;
+
+    transform: translateY(-50%);
+
+    pointer-events: none;
+}
+
+
+.ipgs-privacy-cta-decoration span {
+    position: absolute;
+
+    inset: 0;
+
+    margin: auto;
+
+    border: 1px solid rgba(95, 182, 213, 0.12);
+
+    border-radius: 50%;
+}
+
+
+.ipgs-privacy-cta-decoration span:nth-child(2) {
+    width: 70%;
+    height: 70%;
+}
+
+
+.ipgs-privacy-cta-decoration span:nth-child(3) {
+    width: 42%;
+    height: 42%;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 991px) {
+
+    .ipgs-privacy-page .container {
+        width: calc(100% - 36px);
+    }
+
+
+    .ipgs-privacy-main {
+        padding: 75px 0 90px;
+    }
+
+
+    .ipgs-privacy-layout {
+        grid-template-columns: 1fr;
+
+        gap: 45px;
+    }
+
+
+    .ipgs-privacy-sidebar-inner {
+        position: relative;
+
+        top: auto;
+    }
+
+
+    .ipgs-privacy-sidebar nav {
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+
+    .ipgs-privacy-cards,
+    .ipgs-privacy-region-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .ipgs-privacy-cta-layout {
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 575px) {
+
+    .ipgs-privacy-page .container {
+        width: calc(100% - 30px);
+    }
+
+
+    .ipgs-privacy-main {
+        padding: 60px 0 70px;
+    }
+
+
+    .ipgs-privacy-sidebar nav {
+        grid-template-columns: 1fr;
+    }
+
+
+    .ipgs-privacy-block {
+        padding-bottom: 38px;
+
+        margin-bottom: 38px;
+    }
+
+
+    .ipgs-privacy-block h1 {
+        font-size: 36px;
+    }
+
+
+    .ipgs-privacy-block h2 {
+        font-size: 28px;
+    }
+
+
+    .ipgs-privacy-block > p,
+    .ipgs-privacy-subsection > p {
+        font-size: 14px;
+    }
+
+
+    .ipgs-privacy-subsection {
+        padding: 22px 20px;
+    }
+
+
+    .ipgs-privacy-cards article,
+    .ipgs-privacy-region-grid article {
+        padding: 22px;
+    }
+
+
+    .ipgs-privacy-cta {
+        padding: 65px 0;
+    }
+
+
+    .ipgs-privacy-cta-content h2 {
+        font-size: 35px;
+    }
+
+
+    .ipgs-privacy-cta-btn {
+        width: 100%;
+    }
+
+}

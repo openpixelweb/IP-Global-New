@@ -1,0 +1,1127 @@
+/* =========================================================
+   IPGS TERMS OF SERVICE PAGE
+========================================================= */
+
+.ipgs-terms-page {
+    width: 100%;
+    overflow: hidden;
+
+    background: #FFFFFF;
+
+    color: #1C2B36;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.ipgs-terms-page .container {
+    width: min(1290px, calc(100% - 48px));
+
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   SCROLL OFFSET
+========================================================= */
+
+.ipgs-terms-page section[id] {
+    scroll-margin-top: 115px;
+}
+
+
+/* =========================================================
+   REVEAL ANIMATION
+========================================================= */
+
+.ipgs-terms-page [data-terms-reveal] {
+    opacity: 0;
+
+    transform: translateY(22px);
+
+    transition:
+        opacity 0.65s ease,
+        transform 0.65s ease;
+}
+
+
+.ipgs-terms-page [data-terms-reveal].is-visible {
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   SMALL LABEL
+========================================================= */
+
+.ipgs-terms-label {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 20px;
+
+    color: #2F89B0;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    line-height: 1;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+}
+
+
+.ipgs-terms-label > span {
+    width: 34px;
+    height: 2px;
+
+    display: block;
+
+    background: #2F89B0;
+}
+
+
+.ipgs-terms-label-light {
+    color: #A9D7E8;
+}
+
+
+.ipgs-terms-label-light > span {
+    background: #5FB6D5;
+}
+
+
+/* =========================================================
+   INTRO
+========================================================= */
+
+.ipgs-terms-intro {
+    position: relative;
+
+    padding: 90px 0 80px;
+
+    background: #F5F8FA;
+}
+
+
+.ipgs-terms-intro::after {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    right: 0;
+
+    width: 28%;
+    height: 100%;
+
+    background:
+        linear-gradient(
+            135deg,
+            transparent,
+            rgba(47, 137, 176, 0.06)
+        );
+
+    pointer-events: none;
+}
+
+
+.ipgs-terms-intro-inner {
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 900px;
+}
+
+
+.ipgs-terms-intro h1 {
+    margin:
+        0
+        0
+        25px;
+
+    color: #0F1E2A;
+
+    font-size: clamp(
+        42px,
+        5vw,
+        68px
+    );
+
+    font-weight: 700;
+
+    line-height: 1.05;
+
+    letter-spacing: -2px;
+}
+
+
+.ipgs-terms-intro p {
+    max-width: 830px;
+
+    margin:
+        0
+        0
+        16px;
+
+    color: #5F6E78;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+}
+
+
+.ipgs-terms-intro
+.ipgs-terms-lead {
+    color: #1C2B36;
+
+    font-size: 20px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   LAST UPDATED
+========================================================= */
+
+.ipgs-terms-updated {
+    width: fit-content;
+
+    margin-top: 30px;
+
+    padding:
+        12px
+        16px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    background: #FFFFFF;
+
+    border:
+        1px solid
+        #D9E7EE;
+
+    color: #5F6E78;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+
+.ipgs-terms-updated i {
+    color: #2F89B0;
+
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   MAIN AREA
+========================================================= */
+
+.ipgs-terms-main {
+    padding: 100px 0 120px;
+
+    background: #FFFFFF;
+}
+
+
+.ipgs-terms-layout {
+    display: grid;
+
+    grid-template-columns:
+        260px
+        minmax(0, 1fr);
+
+    align-items: start;
+
+    gap: 75px;
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.ipgs-terms-sidebar {
+    position: relative;
+}
+
+
+.ipgs-terms-sidebar-inner {
+    position: sticky;
+
+    top: 115px;
+
+    padding:
+        25px
+        22px;
+
+    background: #F5F8FA;
+
+    border:
+        1px solid
+        #D9E7EE;
+}
+
+
+.ipgs-terms-sidebar-title {
+    display: block;
+
+    margin-bottom: 20px;
+
+    padding-bottom: 13px;
+
+    border-bottom:
+        1px solid
+        #D9E7EE;
+
+    color: #0F1E2A;
+
+    font-size: 14px;
+
+    font-weight: 800;
+}
+
+
+.ipgs-terms-sidebar nav {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+
+.ipgs-terms-sidebar nav a {
+    position: relative;
+
+    padding:
+        9px
+        8px
+        9px
+        15px;
+
+    color: #5F6E78;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    line-height: 1.45;
+
+    text-decoration: none;
+
+    transition:
+        color 0.25s ease,
+        background 0.25s ease,
+        padding-left 0.25s ease;
+}
+
+
+.ipgs-terms-sidebar nav a::before {
+    content: "";
+
+    position: absolute;
+
+    top: 50%;
+    left: 0;
+
+    width: 4px;
+    height: 4px;
+
+    border-radius: 50%;
+
+    background: #A9D7E8;
+
+    transform:
+        translateY(-50%);
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+
+.ipgs-terms-sidebar nav a:hover {
+    padding-left: 20px;
+
+    background: #EAF5FA;
+
+    color: #2F89B0;
+}
+
+
+.ipgs-terms-sidebar nav a:hover::before {
+    background: #2F89B0;
+
+    transform:
+        translateY(-50%)
+        scale(1.5);
+}
+
+
+/* =========================================================
+   CONTENT AREA
+========================================================= */
+
+.ipgs-terms-content {
+    min-width: 0;
+}
+
+
+/* =========================================================
+   LEGAL BLOCK
+========================================================= */
+
+.ipgs-terms-block {
+    position: relative;
+
+    padding:
+        0
+        0
+        52px;
+
+    margin:
+        0
+        0
+        52px;
+
+    border-bottom:
+        1px solid
+        #D9E7EE;
+}
+
+
+.ipgs-terms-block:last-child {
+    margin-bottom: 0;
+}
+
+
+.ipgs-terms-block h2 {
+    max-width: 780px;
+
+    margin:
+        0
+        0
+        24px;
+
+    color: #0F1E2A;
+
+    font-size: clamp(
+        27px,
+        3vw,
+        38px
+    );
+
+    font-weight: 700;
+
+    line-height: 1.18;
+
+    letter-spacing: -0.8px;
+}
+
+
+.ipgs-terms-block > p,
+.ipgs-terms-subsection > p {
+    max-width: 900px;
+
+    margin:
+        0
+        0
+        18px;
+
+    color: #5F6E78;
+
+    font-size: 15px;
+
+    line-height: 1.85;
+}
+
+
+.ipgs-terms-block p:last-child,
+.ipgs-terms-subsection p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================================
+   LINKS
+========================================================= */
+
+.ipgs-terms-content a {
+    color: #2F89B0;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition:
+        color 0.25s ease;
+}
+
+
+.ipgs-terms-content a:hover {
+    color: #256F90;
+}
+
+
+/* =========================================================
+   LISTS
+========================================================= */
+
+.ipgs-terms-block ul {
+    max-width: 900px;
+
+    margin:
+        24px
+        0;
+
+    padding: 0;
+
+    list-style: none;
+}
+
+
+.ipgs-terms-block ul li {
+    position: relative;
+
+    margin-bottom: 10px;
+
+    padding:
+        13px
+        16px
+        13px
+        42px;
+
+    background: #F5F8FA;
+
+    border-left:
+        2px solid
+        #D9E7EE;
+
+    color: #5F6E78;
+
+    font-size: 14px;
+
+    line-height: 1.65;
+}
+
+
+.ipgs-terms-block ul li::before {
+    content: "\2713";
+
+    position: absolute;
+
+    top: 13px;
+    left: 16px;
+
+    color: #2F89B0;
+
+    font-size: 14px;
+
+    font-weight: 800;
+}
+
+
+.ipgs-terms-block ul li:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================================
+   SERVICE GRID
+========================================================= */
+
+.ipgs-terms-service-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 18px;
+
+    margin-top: 30px;
+}
+
+
+.ipgs-terms-service-grid article {
+    padding:
+        27px
+        24px;
+
+    background: #F5F8FA;
+
+    border:
+        1px solid
+        #D9E7EE;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.ipgs-terms-service-grid article:hover {
+    transform:
+        translateY(-4px);
+
+    border-color:
+        #A9D7E8;
+
+    box-shadow:
+        0 15px 35px
+        rgba(15, 30, 42, 0.07);
+}
+
+
+.ipgs-terms-service-icon {
+    width: 52px;
+    height: 52px;
+
+    margin-bottom: 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #EAF5FA;
+
+    color: #2F89B0;
+
+    font-size: 24px;
+}
+
+
+.ipgs-terms-service-grid h3 {
+    margin:
+        0
+        0
+        12px;
+
+    color: #0F1E2A;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    line-height: 1.35;
+}
+
+
+.ipgs-terms-service-grid p {
+    margin: 0;
+
+    color: #5F6E78;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   SUBSECTIONS
+========================================================= */
+
+.ipgs-terms-subsection {
+    margin-top: 30px;
+
+    padding:
+        25px
+        27px;
+
+    background: #F5F8FA;
+
+    border-left:
+        3px solid
+        #2F89B0;
+}
+
+
+.ipgs-terms-subsection h3 {
+    margin:
+        0
+        0
+        16px;
+
+    color: #0F1E2A;
+
+    font-size: 20px;
+
+    font-weight: 700;
+
+    line-height: 1.35;
+}
+
+
+.ipgs-terms-subsection ul {
+    margin-bottom: 20px;
+}
+
+
+.ipgs-terms-subsection ul li {
+    background: #FFFFFF;
+}
+
+
+/* =========================================================
+   CTA
+========================================================= */
+
+.ipgs-terms-cta {
+    position: relative;
+
+    padding:
+        100px
+        0;
+
+    overflow: hidden;
+
+    background: #0F1E2A;
+}
+
+
+.ipgs-terms-cta .container {
+    position: relative;
+
+    z-index: 2;
+}
+
+
+.ipgs-terms-cta-layout {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        auto;
+
+    align-items: center;
+
+    gap: 70px;
+}
+
+
+.ipgs-terms-cta-content {
+    max-width: 800px;
+}
+
+
+.ipgs-terms-cta-content h2 {
+    margin:
+        0
+        0
+        20px;
+
+    color: #FFFFFF;
+
+    font-size: clamp(
+        36px,
+        4vw,
+        56px
+    );
+
+    font-weight: 700;
+
+    line-height: 1.08;
+
+    letter-spacing: -1.4px;
+}
+
+
+.ipgs-terms-cta-content p {
+    max-width: 680px;
+
+    margin: 0;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            0.70
+        );
+
+    font-size: 16px;
+
+    line-height: 1.75;
+}
+
+
+.ipgs-terms-cta-content p a {
+    color: #A9D7E8;
+
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   CTA BUTTON
+========================================================= */
+
+.ipgs-terms-cta-btn {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 13px;
+
+    padding:
+        17px
+        26px;
+
+    background: #2F89B0;
+
+    color: #FFFFFF;
+
+    font-size: 14px;
+
+    font-weight: 800;
+
+    text-decoration: none;
+
+    white-space: nowrap;
+
+    transition:
+        background 0.28s ease,
+        transform 0.28s ease,
+        box-shadow 0.28s ease;
+}
+
+
+.ipgs-terms-cta-btn:hover {
+    background: #256F90;
+
+    color: #FFFFFF;
+
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 15px 35px
+        rgba(0, 0, 0, 0.20);
+}
+
+
+.ipgs-terms-cta-btn i {
+    transition:
+        transform 0.25s ease;
+}
+
+
+.ipgs-terms-cta-btn:hover i {
+    transform:
+        translate(
+            3px,
+            -3px
+        );
+}
+
+
+/* =========================================================
+   CTA DECORATION
+========================================================= */
+
+.ipgs-terms-cta-decoration {
+    position: absolute;
+
+    top: 50%;
+    right: -190px;
+
+    width: 520px;
+    height: 520px;
+
+    transform:
+        translateY(-50%);
+
+    pointer-events: none;
+}
+
+
+.ipgs-terms-cta-decoration span {
+    position: absolute;
+
+    inset: 0;
+
+    margin: auto;
+
+    border:
+        1px solid
+        rgba(
+            95,
+            182,
+            213,
+            0.12
+        );
+
+    border-radius: 50%;
+}
+
+
+.ipgs-terms-cta-decoration
+span:nth-child(2) {
+    width: 72%;
+    height: 72%;
+}
+
+
+.ipgs-terms-cta-decoration
+span:nth-child(3) {
+    width: 44%;
+    height: 44%;
+}
+
+
+/* =========================================================
+   LAPTOP
+========================================================= */
+
+@media (max-width: 1199px) {
+
+    .ipgs-terms-layout {
+        grid-template-columns:
+            230px
+            minmax(0, 1fr);
+
+        gap: 50px;
+    }
+
+
+    .ipgs-terms-sidebar-inner {
+        padding:
+            22px
+            17px;
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 991px) {
+
+    .ipgs-terms-page .container {
+        width:
+            calc(
+                100% - 36px
+            );
+    }
+
+
+    .ipgs-terms-intro {
+        padding:
+            75px
+            0
+            65px;
+    }
+
+
+    .ipgs-terms-main {
+        padding:
+            75px
+            0
+            90px;
+    }
+
+
+    .ipgs-terms-layout {
+        grid-template-columns:
+            1fr;
+
+        gap: 45px;
+    }
+
+
+    .ipgs-terms-sidebar-inner {
+        position: relative;
+
+        top: auto;
+    }
+
+
+    .ipgs-terms-sidebar nav {
+        display: grid;
+
+        grid-template-columns:
+            repeat(
+                2,
+                minmax(0, 1fr)
+            );
+
+        gap: 4px;
+    }
+
+
+    .ipgs-terms-service-grid {
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .ipgs-terms-cta {
+        padding:
+            80px
+            0;
+    }
+
+
+    .ipgs-terms-cta-layout {
+        grid-template-columns:
+            1fr;
+
+        gap: 35px;
+    }
+
+
+    .ipgs-terms-cta-action {
+        justify-self: start;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 575px) {
+
+    .ipgs-terms-page .container {
+        width:
+            calc(
+                100% - 30px
+            );
+    }
+
+
+    .ipgs-terms-intro {
+        padding:
+            60px
+            0;
+    }
+
+
+    .ipgs-terms-intro h1 {
+        font-size: 40px;
+
+        letter-spacing: -1px;
+    }
+
+
+    .ipgs-terms-intro
+    .ipgs-terms-lead {
+        font-size: 17px;
+    }
+
+
+    .ipgs-terms-main {
+        padding:
+            60px
+            0
+            70px;
+    }
+
+
+    .ipgs-terms-sidebar nav {
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .ipgs-terms-block {
+        margin-bottom: 38px;
+
+        padding-bottom: 38px;
+    }
+
+
+    .ipgs-terms-block h2 {
+        font-size: 28px;
+    }
+
+
+    .ipgs-terms-block > p,
+    .ipgs-terms-subsection > p {
+        font-size: 14px;
+
+        line-height: 1.75;
+    }
+
+
+    .ipgs-terms-block ul li {
+        padding:
+            12px
+            12px
+            12px
+            37px;
+    }
+
+
+    .ipgs-terms-block ul li::before {
+        left: 13px;
+    }
+
+
+    .ipgs-terms-subsection {
+        padding:
+            22px
+            20px;
+    }
+
+
+    .ipgs-terms-service-grid article {
+        padding:
+            24px
+            21px;
+    }
+
+
+    .ipgs-terms-cta {
+        padding:
+            65px
+            0;
+    }
+
+
+    .ipgs-terms-cta-content h2 {
+        font-size: 35px;
+    }
+
+
+    .ipgs-terms-cta-content p {
+        font-size: 15px;
+    }
+
+
+    .ipgs-terms-cta-btn {
+        width: 100%;
+    }
+
+}

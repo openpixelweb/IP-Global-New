@@ -89,7 +89,7 @@ const menuItems: MenuItem[] = [
 
 
     {
-        title: "Services",
+        title: "Our Services",
         link: "/services",
     },
 

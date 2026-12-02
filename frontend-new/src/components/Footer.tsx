@@ -354,10 +354,16 @@ const Footer = () => {
 
 
                     <div className="ipgs-new-footer-bottom-right">
+                        <Link to="/terms-of-service">
+    Terms of Service
+</Link>
+<Link to="/privacy-policy">
+    Privacy Policy
+</Link>
 
-                        <span>
+                        {/* <span>
                             Technical excellence, delivered.
-                        </span>
+                        </span> */}
 
                     </div>
 
