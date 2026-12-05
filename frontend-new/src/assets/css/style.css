@@ -19935,3 +19935,30 @@ span:nth-child(3) {
     font-size: 17px;
     margin: 10px;
 }
+
+
+
+
+.ipgs-new-footer-cookie-settings {
+    padding: 0;
+
+    border: 0;
+
+    background: transparent;
+
+    color: rgb(255 255 255);
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    transition:
+        color 0.25s ease;
+}
+
+
+.ipgs-new-footer-cookie-settings:hover {
+    color: #5FB6D5;
+}

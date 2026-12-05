@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 
 import HeaderLogo from "../assets/images/logo.png";
-
+import { COOKIE_SETTINGS_EVENT } from "./CookieConsent";
 
 const Footer = () => {
 
@@ -360,7 +360,17 @@ const Footer = () => {
 <Link to="/privacy-policy">
     Privacy Policy
 </Link>
-
+<button
+    type="button"
+    className="ipgs-new-footer-cookie-settings"
+    onClick={() =>
+        window.dispatchEvent(
+            new Event(COOKIE_SETTINGS_EVENT)
+        )
+    }
+>
+    Cookie Settings
+</button>
                         {/* <span>
                             Technical excellence, delivered.
                         </span> */}

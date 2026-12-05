@@ -1,0 +1,641 @@
+/* =========================================================
+   IPGS COOKIE CONSENT
+========================================================= */
+
+.ipgs-cookie-banner {
+    position: fixed;
+
+    left: 24px;
+    right: 24px;
+    bottom: 24px;
+
+    z-index: 99999;
+
+    max-width: 1240px;
+
+    margin: 0 auto;
+
+    background: #FFFFFF;
+
+    border: 1px solid #D9E7EE;
+
+    box-shadow:
+        0 20px 60px
+        rgba(15, 30, 42, 0.18);
+}
+
+
+.ipgs-cookie-banner-inner {
+    padding: 25px 28px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 35px;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.ipgs-cookie-banner-content {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 18px;
+
+    max-width: 760px;
+}
+
+
+.ipgs-cookie-banner-icon {
+    width: 48px;
+    height: 48px;
+
+    flex: 0 0 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #EAF5FA;
+
+    color: #2F89B0;
+
+    font-size: 23px;
+}
+
+
+.ipgs-cookie-small-title {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #2F89B0;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.4px;
+}
+
+
+.ipgs-cookie-banner h2 {
+    margin:
+        0
+        0
+        8px;
+
+    color: #0F1E2A;
+
+    font-size: 21px;
+
+    font-weight: 700;
+
+    line-height: 1.25;
+}
+
+
+.ipgs-cookie-banner p {
+    margin: 0;
+
+    color: #5F6E78;
+
+    font-size: 13px;
+
+    line-height: 1.65;
+}
+
+
+.ipgs-cookie-policy-text {
+    margin-top: 6px !important;
+}
+
+
+.ipgs-cookie-policy-text a {
+    color: #2F89B0;
+
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.ipgs-cookie-banner-actions,
+.ipgs-cookie-modal-footer {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    flex-shrink: 0;
+}
+
+
+.ipgs-cookie-btn {
+    min-height: 43px;
+
+    padding:
+        11px
+        17px;
+
+    border: 1px solid transparent;
+
+    cursor: pointer;
+
+    font-family: inherit;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease;
+}
+
+
+.ipgs-cookie-btn:hover {
+    transform: translateY(-2px);
+}
+
+
+.ipgs-cookie-btn-primary {
+    background: #2F89B0;
+
+    border-color: #2F89B0;
+
+    color: #FFFFFF;
+}
+
+
+.ipgs-cookie-btn-primary:hover {
+    background: #256F90;
+
+    border-color: #256F90;
+}
+
+
+.ipgs-cookie-btn-secondary {
+    background: #0F1E2A;
+
+    border-color: #0F1E2A;
+
+    color: #FFFFFF;
+}
+
+
+.ipgs-cookie-btn-outline {
+    background: #FFFFFF;
+
+    border-color: #D9E7EE;
+
+    color: #1C2B36;
+}
+
+
+.ipgs-cookie-btn-outline:hover {
+    border-color: #2F89B0;
+
+    color: #2F89B0;
+}
+
+
+/* =========================================================
+   MODAL OVERLAY
+========================================================= */
+
+.ipgs-cookie-modal-overlay {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 100000;
+
+    padding: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background:
+        rgba(
+            15,
+            30,
+            42,
+            0.72
+        );
+
+    overflow-y: auto;
+}
+
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+.ipgs-cookie-modal {
+    width: min(
+        680px,
+        100%
+    );
+
+    max-height:
+        calc(
+            100vh - 50px
+        );
+
+    overflow-y: auto;
+
+    background: #FFFFFF;
+
+    box-shadow:
+        0 25px 70px
+        rgba(0, 0, 0, 0.25);
+}
+
+
+/* =========================================================
+   MODAL HEADER
+========================================================= */
+
+.ipgs-cookie-modal-header {
+    padding:
+        26px
+        28px;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    border-bottom:
+        1px solid
+        #D9E7EE;
+}
+
+
+.ipgs-cookie-modal-header span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #2F89B0;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.4px;
+}
+
+
+.ipgs-cookie-modal-header h2 {
+    margin: 0;
+
+    color: #0F1E2A;
+
+    font-size: 27px;
+
+    line-height: 1.2;
+}
+
+
+.ipgs-cookie-modal-close {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex: 0 0 40px;
+
+    border: 1px solid #D9E7EE;
+
+    background: #FFFFFF;
+
+    color: #0F1E2A;
+
+    cursor: pointer;
+
+    font-size: 21px;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.ipgs-cookie-modal-description {
+    padding:
+        20px
+        28px;
+
+    background: #F5F8FA;
+}
+
+
+.ipgs-cookie-modal-description p {
+    margin: 0;
+
+    color: #5F6E78;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   OPTIONS
+========================================================= */
+
+.ipgs-cookie-options {
+    padding:
+        0
+        28px;
+}
+
+
+.ipgs-cookie-option {
+    padding:
+        22px
+        0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+    border-bottom:
+        1px solid
+        #D9E7EE;
+}
+
+
+.ipgs-cookie-option:last-child {
+    border-bottom: 0;
+}
+
+
+.ipgs-cookie-option h3 {
+    margin:
+        0
+        0
+        6px;
+
+    color: #0F1E2A;
+
+    font-size: 16px;
+
+    font-weight: 700;
+}
+
+
+.ipgs-cookie-option p {
+    max-width: 480px;
+
+    margin: 0;
+
+    color: #5F6E78;
+
+    font-size: 12px;
+
+    line-height: 1.6;
+}
+
+
+.ipgs-cookie-always-on {
+    flex-shrink: 0;
+
+    color: #2F89B0;
+
+    font-size: 11px;
+
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   SWITCH
+========================================================= */
+
+.ipgs-cookie-switch {
+    position: relative;
+
+    width: 48px;
+    height: 26px;
+
+    flex:
+        0
+        0
+        48px;
+
+    padding: 0;
+
+    border: 0;
+
+    border-radius: 20px;
+
+    background: #C9D3D9;
+
+    cursor: pointer;
+
+    transition:
+        background
+        0.25s ease;
+}
+
+
+.ipgs-cookie-switch span {
+    position: absolute;
+
+    top: 4px;
+    left: 4px;
+
+    width: 18px;
+    height: 18px;
+
+    border-radius: 50%;
+
+    background: #FFFFFF;
+
+    transition:
+        transform
+        0.25s ease;
+}
+
+
+.ipgs-cookie-switch.active {
+    background: #2F89B0;
+}
+
+
+.ipgs-cookie-switch.active span {
+    transform:
+        translateX(22px);
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.ipgs-cookie-modal-footer {
+    padding:
+        22px
+        28px;
+
+    justify-content:
+        flex-end;
+
+    border-top:
+        1px solid
+        #D9E7EE;
+
+    background: #F5F8FA;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 991px) {
+
+    .ipgs-cookie-banner-inner {
+        align-items:
+            flex-start;
+
+        flex-direction:
+            column;
+    }
+
+
+    .ipgs-cookie-banner-actions {
+        width: 100%;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 575px) {
+
+    .ipgs-cookie-banner {
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+    }
+
+
+    .ipgs-cookie-banner-inner {
+        padding:
+            20px
+            18px;
+
+        gap: 20px;
+    }
+
+
+    .ipgs-cookie-banner-content {
+        gap: 12px;
+    }
+
+
+    .ipgs-cookie-banner-icon {
+        display: none;
+    }
+
+
+    .ipgs-cookie-banner h2 {
+        font-size: 19px;
+    }
+
+
+    .ipgs-cookie-banner-actions {
+        display: grid;
+
+        grid-template-columns:
+            1fr;
+
+        width: 100%;
+    }
+
+
+    .ipgs-cookie-btn {
+        width: 100%;
+    }
+
+
+    .ipgs-cookie-modal-overlay {
+        padding: 12px;
+    }
+
+
+    .ipgs-cookie-modal {
+        max-height:
+            calc(
+                100vh - 24px
+            );
+    }
+
+
+    .ipgs-cookie-modal-header,
+    .ipgs-cookie-modal-description,
+    .ipgs-cookie-options,
+    .ipgs-cookie-modal-footer {
+        padding-left: 19px;
+        padding-right: 19px;
+    }
+
+
+    .ipgs-cookie-modal-header h2 {
+        font-size: 23px;
+    }
+
+
+    .ipgs-cookie-option {
+        gap: 15px;
+    }
+
+
+    .ipgs-cookie-modal-footer {
+        display: grid;
+
+        grid-template-columns:
+            1fr;
+
+        gap: 8px;
+    }
+
+}

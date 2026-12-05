@@ -16,7 +16,7 @@ import BottomToTopButton from "./components/BottomToTopButton.tsx";
 import Preloader from "./components/Preloader.tsx";
 
 import { routesWithMainLayout1 } from "./routing/Routing.tsx";
-
+import CookieConsent from "./components/CookieConsent.tsx";
 function App() {
     return (
         <Router>
@@ -39,6 +39,7 @@ function App() {
             </Routes>
 
             <BottomToTopButton />
+            <CookieConsent />
         </Router>
     );
 }
