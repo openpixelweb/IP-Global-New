@@ -105,10 +105,10 @@ const menuItems: MenuItem[] = [
                 title: "How We Work",
                 link: "/how-we-work",
             },
-            {
-                title: "Our Team",
-                link: "/our-team",
-            },
+            // {
+            //     title: "Our Team",
+            //     link: "/our-team",
+            // },
             {
                 title: "Culture",
                 link: "/culture",

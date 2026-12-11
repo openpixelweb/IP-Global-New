@@ -36,48 +36,6 @@ interface ServiceCategory {
 
 const serviceCategories: ServiceCategory[] = [
     {
-        eyebrow: "Critical Infrastructure",
-
-        title: "Operational Technology",
-
-        description:
-            "Our operational technology services keep safety at the centre of rail and energy projects.",
-
-        image: OperationalTechnologyImage,
-
-        imageAlt:
-            "IPGS operational technology specialists working on critical infrastructure",
-
-        link:
-            "/operational-technology",
-
-        button:
-            "View Operational Technology Services",
-
-        items: [
-            {
-                title: "Rail and Transport",
-
-                description:
-                    "We help you modernise signalling and control networks, including your move from older transmission systems. Every change is tested and assured before it goes live, so you can switch over with confidence.",
-
-                link:
-                    "/rail-transport",
-            },
-
-            {
-                title: "Energy, Oil & Gas",
-
-                description:
-                    "Your remote operations stay securely connected to the control rooms that depend on them. Safety systems are kept apart from corporate traffic, which protects production without slowing your daily work.",
-
-                link:
-                    "/energy-oil-gas",
-            },
-        ],
-    },
-
-    {
         eyebrow: "Mobile & Network",
 
         title: "Telecom Network Services",
@@ -197,6 +155,47 @@ const serviceCategories: ServiceCategory[] = [
 
                 link:
                     "/distribution",
+            },
+        ],
+    },
+       {
+        eyebrow: "Critical Infrastructure",
+
+        title: "Operational Technology",
+
+        description:
+            "Our operational technology services keep safety at the centre of rail and energy projects.",
+
+        image: OperationalTechnologyImage,
+
+        imageAlt:
+            "IPGS operational technology specialists working on critical infrastructure",
+
+        link:
+            "/operational-technology",
+
+        button:
+            "View Operational Technology Services",
+
+        items: [
+            {
+                title: "Rail and Transport",
+
+                description:
+                    "We help you modernise signalling and control networks, including your move from older transmission systems. Every change is tested and assured before it goes live, so you can switch over with confidence.",
+
+                link:
+                    "/rail-transport",
+            },
+
+            {
+                title: "Energy, Oil & Gas",
+
+                description:
+                    "Your remote operations stay securely connected to the control rooms that depend on them. Safety systems are kept apart from corporate traffic, which protects production without slowing your daily work.",
+
+                link:
+                    "/energy-oil-gas",
             },
         ],
     },

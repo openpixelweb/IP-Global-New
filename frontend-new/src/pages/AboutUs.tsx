@@ -5,9 +5,9 @@ import { Link } from "react-router-dom";
 // import AboutImg3 from "../assets/images/about/image-3.png";
 
 import AboutImage from "../assets/images/abt-01.jpg";
+import WorldMap from "../assets/images/ipgs-world-map.png";
 
-
-type AboutCounterProps = { end: number; suffix?: string };
+type AboutCounterProps = { end: number; suffix?: string };  
 const AboutCounter = ({end, suffix = ""}: AboutCounterProps) => {
     const [value, setValue] = useState(0);
     const ref = useRef<HTMLSpanElement>(null);
@@ -46,7 +46,38 @@ const AboutCounter = ({end, suffix = ""}: AboutCounterProps) => {
     }, [end]);
     return <span ref={ref}>{value.toLocaleString("en-GB")}{suffix}</span>;
 };
-
+const globalLocations = [
+    {
+        id: 1,
+        country: "United Kingdom",
+        left: "42.5%",
+        top: "27%",
+    },
+    {
+        id: 2,
+        country: "Poland",
+        left: "51%",
+        top: "32%",
+    },
+    {
+        id: 3,
+        country: "UAE",
+        left: "58%",
+        top: "53%",
+    },
+    {
+        id: 4,
+        country: "India",
+        left: "65%",
+        top: "55%",
+    },
+    {
+        id: 5,
+        country: "Australia",
+        left: "84%",
+        top: "80%",
+    },
+];
 const AboutUs: React.FC = () => { 
 
     return (
@@ -243,15 +274,155 @@ const AboutUs: React.FC = () => {
 
 </section>
 
+{/* =========================================================
+    GLOBAL PRESENCE
+========================================================= */}
 
-
-<section className="ipgs-about-growth-section">
+<section className="ipgs-global-presence">
 
     <div className="container">
 
         {/* =========================================
-            SECTION HEADER
+            SECTION HEADING
         ========================================= */}
+
+        <div className="ipgs-global-presence__heading">
+
+            <div className="ipgs-section-label">
+
+                <span className="ipgs-label-dot"></span>
+
+                <p>
+                    Global Presence
+                </p>
+
+            </div>
+
+
+            <h2>
+                Global Reach.
+                <span> Local Expertise.</span>
+            </h2>
+
+
+            <p>
+                IP Global Services supports customers through an
+                established presence across the United Kingdom,
+                India, UAE, Poland and Australia.
+            </p>
+
+        </div>
+
+
+
+        {/* =========================================
+            WORLD MAP
+        ========================================= */}
+
+        <div className="ipgs-global-map">
+
+            <img
+                src={WorldMap}
+                alt="IP Global Services worldwide locations across the United Kingdom, Poland, UAE, India and Australia"
+                className="ipgs-global-map__image"
+            />
+
+
+            {/* =====================================
+                MAP LOCATIONS
+            ===================================== */}
+
+            {globalLocations.map((location) => (
+
+                <div
+                    key={location.id}
+                    className="ipgs-global-map__location"
+                    style={{
+                        left: location.left,
+                        top: location.top,
+                    }}
+                >
+
+                    <div className="ipgs-global-map__pin">
+
+                        <span className="ipgs-global-map__pulse"></span>
+
+
+                        <span className="ipgs-global-map__pin-icon">
+
+                            <i
+                                className="ri-map-pin-2-fill"
+                                aria-hidden="true"
+                            ></i>
+
+                        </span>
+
+                    </div>
+
+
+                    <span className="ipgs-global-map__label">
+
+                        {location.country}
+
+                    </span>
+
+                </div>
+
+            ))}
+
+        </div>
+
+
+
+        {/* =========================================
+            COUNTRY LIST
+        ========================================= */}
+
+        <div className="ipgs-global-presence__countries">
+
+            {globalLocations.map((location) => (
+
+                <div
+                    className="ipgs-global-country"
+                    key={`country-${location.id}`}
+                >
+
+                    <span className="ipgs-global-country__icon">
+
+                        <i
+                            className="ri-map-pin-line"
+                            aria-hidden="true"
+                        ></i>
+
+                    </span>
+
+
+                    <span className="ipgs-global-country__name">
+
+                        {location.country}
+
+                    </span>
+
+                    <i
+                        className="ri-arrow-right-up-line ipgs-global-country__arrow"
+                        aria-hidden="true"
+                    ></i>
+
+                </div>
+
+            ))}
+
+        </div>
+
+    </div>
+
+</section>
+
+{/* <section className="ipgs-about-growth-section">
+
+    <div className="container">
+
+
 
         <div className="ipgs-about-growth-head">
 
@@ -274,13 +445,11 @@ const AboutUs: React.FC = () => {
         </div>
 
 
-        {/* =========================================
-            TIMELINE
-        ========================================= */}
+
 
         <div className="ipgs-about-growth-timeline">
 
-            {/* ITEM 1 */}
+           
 
             <div className="ipgs-about-growth-item">
 
@@ -302,7 +471,7 @@ const AboutUs: React.FC = () => {
             </div>
 
 
-            {/* ITEM 2 */}
+            
 
             <div className="ipgs-about-growth-item">
 
@@ -324,7 +493,7 @@ const AboutUs: React.FC = () => {
             </div>
 
 
-            {/* ITEM 3 */}
+           
 
             <div className="ipgs-about-growth-item">
 
@@ -348,9 +517,7 @@ const AboutUs: React.FC = () => {
         </div>
 
 
-        {/* =========================================
-            SUPPORTING CONTENT
-        ========================================= */}
+  
 
         <div className="ipgs-about-growth-bottom">
 
@@ -366,7 +533,7 @@ const AboutUs: React.FC = () => {
 
     </div>
 
-</section>
+</section> */}
 
 
 

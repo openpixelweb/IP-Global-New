@@ -405,82 +405,7 @@ const Home1: React.FC = () => {
                 CARD 01
             ===================================== */}
 
-            <div className="ipgs-flip-card">
-
-                <div className="ipgs-flip-card-inner">
-
-
-                    {/* FRONT */}
-
-                    <div className="ipgs-flip-card-front">
-
-                        <div className="ipgs-flip-card-top">
-                            <div className="ipgs-flip-card-icon"><i className="ri-train-line" aria-hidden="true"></i></div>
-
-                            <span className="ipgs-flip-card-arrow">
-                                <i className="ri-arrow-right-up-line"></i>
-                            </span>
-
-                        </div>
-
-
-                        <div className="ipgs-flip-card-front-content">
-
-                            <span>
-                                CRITICAL INFRASTRUCTURE
-                            </span>
-
-                            <h3>
-                                Operational Technology
-                            </h3>
-
-                        </div>
-
-
-                        <div className="ipgs-flip-card-footer">
-
-                           
-
-                            <span className="ipgs-flip-card-line"></span>
-
-                        </div>
-
-                    </div>
-
-
-                    {/* BACK */}
-
-                    <div className="ipgs-flip-card-back">
-
-                        <div className="ipgs-flip-card-back-heading">
-                            <span className="ipgs-flip-card-back-icon"><i className="ri-train-line" aria-hidden="true"></i></span>
-                            <h3>Operational Technology</h3>
-                        </div>
-
-
-                        <p>
-                            From IP/MPLS networks for rail signalling
-                            and control systems to IEC 62443-aligned
-                            security for energy, oil and gas
-                            environments, safety and availability lead
-                            every decision at IPGS.
-                        </p>
-
-
-                        <Link
-                            to="#"
-                            className="ipgs-flip-card-link"
-                        >
-                            Learn More
-
-                            <i className="ri-arrow-right-up-line"></i>
-                        </Link>
-
-                    </div>
-
-                </div>
-
-            </div>
+            
 
 
             {/* =====================================
@@ -568,6 +493,7 @@ const Home1: React.FC = () => {
                 CARD 03
             ===================================== */}
 
+
             <div className="ipgs-flip-card">
 
                 <div className="ipgs-flip-card-inner">
@@ -644,6 +570,84 @@ const Home1: React.FC = () => {
                 </div>
 
             </div>
+
+
+                        <div className="ipgs-flip-card">
+
+                <div className="ipgs-flip-card-inner">
+
+
+                    {/* FRONT */}
+
+                    <div className="ipgs-flip-card-front">
+
+                        <div className="ipgs-flip-card-top">
+                            <div className="ipgs-flip-card-icon"><i className="ri-train-line" aria-hidden="true"></i></div>
+
+                            <span className="ipgs-flip-card-arrow">
+                                <i className="ri-arrow-right-up-line"></i>
+                            </span>
+
+                        </div>
+
+
+                        <div className="ipgs-flip-card-front-content">
+
+                            <span>
+                                CRITICAL INFRASTRUCTURE
+                            </span>
+
+                            <h3>
+                                Operational Technology
+                            </h3>
+
+                        </div>
+
+
+                        <div className="ipgs-flip-card-footer">
+
+                           
+
+                            <span className="ipgs-flip-card-line"></span>
+
+                        </div>
+
+                    </div>
+
+
+                    {/* BACK */}
+
+                    <div className="ipgs-flip-card-back">
+
+                        <div className="ipgs-flip-card-back-heading">
+                            <span className="ipgs-flip-card-back-icon"><i className="ri-train-line" aria-hidden="true"></i></span>
+                            <h3>Operational Technology</h3>
+                        </div>
+
+
+                        <p>
+                            From IP/MPLS networks for rail signalling
+                            and control systems to IEC 62443-aligned
+                            security for energy, oil and gas
+                            environments, safety and availability lead
+                            every decision at IPGS.
+                        </p>
+
+
+                        <Link
+                            to="#"
+                            className="ipgs-flip-card-link"
+                        >
+                            Learn More
+
+                            <i className="ri-arrow-right-up-line"></i>
+                        </Link>
+
+                    </div>
+
+                </div>
+
+            </div>S
 
         </div>
 
@@ -1689,13 +1693,11 @@ const Home1: React.FC = () => {
     CLIENT REVIEWS - FINAL AUTO SLIDER
 ===================================================== */}
 
-<section className="ipgs-review-slider-section">
+{/* <section className="ipgs-review-slider-section">
 
     <div className="container">
 
-        {/* =========================================
-            HEADER
-        ========================================= */}
+        
 
         <div className="ipgs-review-slider-header">
 
@@ -1737,9 +1739,7 @@ const Home1: React.FC = () => {
         </div>
 
 
-        {/* =========================================
-            RATING SUMMARY
-        ========================================= */}
+        
 
         <div className="ipgs-review-rating-bar">
 
@@ -1775,23 +1775,19 @@ const Home1: React.FC = () => {
         </div>
 
 
-        {/* =========================================
-            AUTO SLIDER
-        ========================================= */}
+        
 
         <div className="ipgs-review-auto-wrapper">
 
             <div className="ipgs-review-auto-track">
 
 
-                {/* =================================
-                    ORIGINAL REVIEW GROUP
-                ================================= */}
+                
 
                 <div className="ipgs-review-auto-group">
 
 
-                    {/* REVIEW 1 */}
+                    
 
                     <article className="ipgs-review-slide">
 
@@ -1858,7 +1854,7 @@ const Home1: React.FC = () => {
                     </article>
 
 
-                    {/* REVIEW 2 */}
+                    
 
                     <article className="ipgs-review-slide">
 
@@ -1925,7 +1921,7 @@ const Home1: React.FC = () => {
                     </article>
 
 
-                    {/* REVIEW 3 */}
+                    
 
                     <article className="ipgs-review-slide">
 
@@ -1993,9 +1989,7 @@ const Home1: React.FC = () => {
                 </div>
 
 
-                {/* =================================
-                    DUPLICATE GROUP FOR LOOP
-                ================================= */}
+                
 
                 <div
                     className="ipgs-review-auto-group"
@@ -2003,7 +1997,7 @@ const Home1: React.FC = () => {
                 >
 
 
-                    {/* REVIEW 1 DUPLICATE */}
+                    
 
                     <article className="ipgs-review-slide">
 
@@ -2070,8 +2064,7 @@ const Home1: React.FC = () => {
                     </article>
 
 
-                    {/* REVIEW 2 DUPLICATE */}
-
+                    
                     <article className="ipgs-review-slide">
 
                         <div className="ipgs-review-slide-top">
@@ -2137,7 +2130,7 @@ const Home1: React.FC = () => {
                     </article>
 
 
-                    {/* REVIEW 3 DUPLICATE */}
+                    
 
                     <article className="ipgs-review-slide">
 
@@ -2213,7 +2206,7 @@ const Home1: React.FC = () => {
 
     </div>
 
-</section>
+</section> */}
 
 
  

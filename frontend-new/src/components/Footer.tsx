@@ -3,6 +3,11 @@ import { Link } from "react-router-dom";
 import HeaderLogo from "../assets/images/logo.png";
 import { COOKIE_SETTINGS_EVENT } from "./CookieConsent";
 
+import Certificate01 from "../assets/images/ipgs-certifi-01.png";
+import Certificate02 from "../assets/images/ipgs-certifi-02.png";
+import Certificate03 from "../assets/images/ipgs-certifi-03.png";
+import Certificate04 from "../assets/images/ipgs-certifi-04.png";
+
 const Footer = () => {
 
     return (
@@ -64,7 +69,7 @@ const Footer = () => {
                             </a>
 
 
-                            <a
+                            {/* <a
                                 href="https://www.youtube.com/"
                                 target="_blank"
                                 rel="noreferrer"
@@ -91,7 +96,7 @@ const Footer = () => {
                                 aria-label="Instagram"
                             >
                                 <i className="ri-instagram-line"></i>
-                            </a>
+                            </a> */}
 
                         </div>
 
@@ -113,42 +118,42 @@ const Footer = () => {
                         <ul>
 
                             <li>
-                                <Link to="#">
+                                <Link to="/AboutUs">
                                     About IPGS
                                 </Link>
                             </li>
 
 
                             <li>
-                                <Link to="#">
+                                <Link to="/how-we-work">
                                     How We Work
                                 </Link>
                             </li>
 
 
-                            <li>
+                            {/* <li>
                                 <Link to="#">
                                     Our Team
                                 </Link>
-                            </li>
+                            </li> */}
 
 
                             <li>
-                                <Link to="#">
+                                <Link to="/culture">
                                     Culture
                                 </Link>
                             </li>
 
 
                             <li>
-                                <Link to="#">
+                                <Link to="/careers">
                                     Careers
                                 </Link>
                             </li>
 
 
                             <li>
-                                <Link to="#">
+                                <Link to="/ipgs-academy">
                                     IPGS Academy
                                 </Link>
                             </li>
@@ -174,16 +179,18 @@ const Footer = () => {
 
                             <li>
                                 <Link to="#">
+                                    Telecom Network Services
+                                </Link>
+                            </li>
+
+                            <li>
+                                <Link to="#">
                                     Operational Technology
                                 </Link>
                             </li>
 
 
-                            <li>
-                                <Link to="#">
-                                    Telecom Network Services
-                                </Link>
-                            </li>
+                            
 
 
                             <li>
@@ -315,20 +322,47 @@ const Footer = () => {
                         </div>
 
 
-                        {/* CONTACT BUTTON */}
+{/* CERTIFICATES */}
 
-                        <Link
-                            to="#"
-                            className="ipgs-new-footer-contact-btn"
-                        >
+<div className="ipgs-new-footer-certificates">
 
-                            <span>
-                                Contact IPGS
-                            </span>
+    <div className="ipgs-new-footer-certificates-title">
+        Certifications
+    </div>
 
-                            <i className="ri-arrow-right-up-line"></i>
+    <div className="ipgs-new-footer-certificates-row">
 
-                        </Link>
+        <div className="ipgs-new-footer-certificate">
+            <img
+                src={Certificate01}
+                alt="IPGS Certification"
+            />
+        </div>
+
+        <div className="ipgs-new-footer-certificate">
+            <img
+                src={Certificate02}
+                alt="IPGS Certification"
+            />
+        </div>
+
+        <div className="ipgs-new-footer-certificate">
+            <img
+                src={Certificate03}
+                alt="IPGS Certification"
+            />
+        </div>
+
+        <div className="ipgs-new-footer-certificate">
+            <img
+                src={Certificate04}
+                alt="IPGS Certification"
+            />
+        </div>
+
+    </div>
+
+</div>
 
                     </div>
 
