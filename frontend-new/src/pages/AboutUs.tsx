@@ -50,35 +50,48 @@ const globalLocations = [
     {
         id: 1,
         country: "United Kingdom",
+        address:
+            "Gf35 & 36 Arena Business Centre 100 Berkshire Plac Wharfedale Road, Winnersh, Wokingham, England, RG41 5RD United Kingdom",
         left: "42.5%",
         top: "27%",
     },
     {
         id: 2,
         country: "Poland",
+        address:
+            "ul. Pawła Wyodkowica No. 8, LU101, Kraków, 31-452, Poland",
         left: "51%",
         top: "32%",
     },
     {
         id: 3,
         country: "UAE",
+        address:
+            "DSO-IZFA, Dubai Digital Park, Dubai Silicon Oasis, UAE, Dubai",
         left: "58%",
         top: "53%",
     },
     {
         id: 4,
         country: "India",
+        address:
+            "207, Pearls Best Heights-1, Netaji Subhash Place, Pitampura, New Delhi-110034",
         left: "65%",
         top: "55%",
     },
     {
         id: 5,
         country: "Australia",
+        address:
+            "Unit 1, 22 Graeme Ave, Montmorency VIC 3094, Australia",
         left: "84%",
         top: "80%",
     },
 ];
-const AboutUs: React.FC = () => { 
+const AboutUs: React.FC = () => {
+
+    const [activeLocation, setActiveLocation] =
+        useState<number | null>(null);
 
     return (
         <>
@@ -282,6 +295,7 @@ const AboutUs: React.FC = () => {
 
     <div className="container">
 
+
         {/* =========================================
             SECTION HEADING
         ========================================= */}
@@ -332,43 +346,100 @@ const AboutUs: React.FC = () => {
                 MAP LOCATIONS
             ===================================== */}
 
-            {globalLocations.map((location) => (
+            {globalLocations.map((location) => {
 
-                <div
-                    key={location.id}
-                    className="ipgs-global-map__location"
-                    style={{
-                        left: location.left,
-                        top: location.top,
-                    }}
-                >
+                const isActive =
+                    activeLocation === location.id;
 
-                    <div className="ipgs-global-map__pin">
+                return (
 
-                        <span className="ipgs-global-map__pulse"></span>
+                    <div
+                        key={location.id}
+                        className={`ipgs-global-map__location ${
+                            isActive
+                                ? "is-active"
+                                : ""
+                        }`}
+                        style={{
+                            left: location.left,
+                            top: location.top,
+                        }}
+                        onMouseEnter={() =>
+                            setActiveLocation(
+                                location.id
+                            )
+                        }
+                        onMouseLeave={() =>
+                            setActiveLocation(
+                                null
+                            )
+                        }
+                    >
 
 
-                        <span className="ipgs-global-map__pin-icon">
+                        {/* PIN */}
 
-                            <i
-                                className="ri-map-pin-2-fill"
-                                aria-hidden="true"
-                            ></i>
+                        <div className="ipgs-global-map__pin">
+
+                            <span className="ipgs-global-map__pulse"></span>
+
+                            <span className="ipgs-global-map__pin-icon">
+
+                                <i
+                                    className="ri-map-pin-2-fill"
+                                    aria-hidden="true"
+                                ></i>
+
+                            </span>
+
+                        </div>
+
+
+
+                        {/* COUNTRY LABEL */}
+
+                        <span className="ipgs-global-map__label">
+
+                            {location.country}
 
                         </span>
 
+
+
+                        {/* ADDRESS CARD */}
+
+                        <div className="ipgs-global-map__address">
+
+                            <div className="ipgs-global-map__address-head">
+
+                                <span className="ipgs-global-map__address-icon">
+
+                                    <i
+                                        className="ri-map-pin-line"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                </span>
+
+
+                                <strong>
+                                    {location.country}
+                                </strong>
+
+                            </div>
+
+
+                            <p>
+                                {location.address}
+                            </p>
+
+                        </div>
+
                     </div>
 
+                );
 
-                    <span className="ipgs-global-map__label">
-
-                        {location.country}
-
-                    </span>
-
-                </div>
-
-            ))}
+            })}
 
         </div>
 
@@ -380,39 +451,113 @@ const AboutUs: React.FC = () => {
 
         <div className="ipgs-global-presence__countries">
 
-            {globalLocations.map((location) => (
+            {globalLocations.map((location) => {
 
-                <div
-                    className="ipgs-global-country"
-                    key={`country-${location.id}`}
-                >
+                const isActive =
+                    activeLocation === location.id;
 
-                    <span className="ipgs-global-country__icon">
+                return (
+
+                    <div
+                        className={`ipgs-global-country ${
+                            isActive
+                                ? "is-active"
+                                : ""
+                        }`}
+                        key={`country-${location.id}`}
+                        onMouseEnter={() =>
+                            setActiveLocation(
+                                location.id
+                            )
+                        }
+                        onMouseLeave={() =>
+                            setActiveLocation(
+                                null
+                            )
+                        }
+                    >
+
+                        <span className="ipgs-global-country__icon">
+
+                            <i
+                                className="ri-map-pin-line"
+                                aria-hidden="true"
+                            ></i>
+
+                        </span>
+
+
+                        <span className="ipgs-global-country__name">
+
+                            {location.country}
+
+                        </span>
+
 
                         <i
-                            className="ri-map-pin-line"
+                            className="ri-arrow-right-up-line ipgs-global-country__arrow"
                             aria-hidden="true"
                         ></i>
 
-                    </span>
+                    </div>
 
+                );
 
-                    <span className="ipgs-global-country__name">
-
-                        {location.country}
-
-                    </span>
-
-                    <i
-                        className="ri-arrow-right-up-line ipgs-global-country__arrow"
-                        aria-hidden="true"
-                    ></i>
-
-                </div>
-
-            ))}
+            })}
 
         </div>
+
+
+
+        {/* =========================================
+            MOBILE ADDRESS DISPLAY
+        ========================================= */}
+
+        {activeLocation && (
+
+            <div className="ipgs-global-mobile-address">
+
+                {globalLocations
+                    .filter(
+                        (location) =>
+                            location.id ===
+                            activeLocation
+                    )
+                    .map(
+                        (location) => (
+
+                            <div
+                                key={`mobile-${location.id}`}
+                                className="ipgs-global-mobile-address__inner"
+                            >
+
+                                <div className="ipgs-global-mobile-address__icon">
+
+                                    <i className="ri-map-pin-line"></i>
+
+                                </div>
+
+
+                                <div>
+
+                                    <strong>
+                                        {location.country}
+                                    </strong>
+
+                                    <p>
+                                        {location.address}
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        )
+                    )}
+
+            </div>
+
+        )}
 
     </div>
 

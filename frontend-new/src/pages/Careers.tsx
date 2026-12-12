@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { CSSProperties, FC, MouseEvent } from "react";
 import { Link } from "react-router-dom";
 
@@ -10,7 +10,15 @@ import "../assets/css/careers.css";
 /* =========================================
    TYPES
 ========================================= */
-
+interface CareerJob {
+    id: number;
+    title: string;
+    location: string;
+    type: string;
+    joining: string;
+    experience: string;
+    description: string;
+}
 interface CareerArea {
     title: string;
     description: string;
@@ -154,11 +162,91 @@ const trackSpotlight = (e: MouseEvent<HTMLElement>) => {
 /* =========================================
    PAGE COMPONENT
 ========================================= */
+const careerJobs: CareerJob[] = [
+    {
+        id: 1,
+        title: "Security Engineer — Zscaler",
+        location: "United Kingdom (UK)",
+        type: "Full Time",
+        joining: "Immediate Joiner",
+        experience: "8–10 Years",
+        description:
+            "We are seeking a Zscaler Security Engineer with 8–10 years of experience to support a large-scale corporate divestiture programme. The role involves building a new ZIA and ZPA tenant for the retained entity, migrating policies and configurations, enabling transitional cross-tenant access, and ensuring secure bidirectional separation and operational readiness for both entities ahead of Day 1.",
+    },
+    {
+        id: 2,
+        title: "Security Engineer — Firewall / Palo Alto",
+        location: "United Kingdom (UK)",
+        type: "Full Time",
+        joining: "Immediate Joiner",
+        experience: "8–10 Years",
+        description:
+            "We are seeking a Firewall/Palo Alto Security Engineer with 8–10 years of experience to support a large-scale corporate divestiture programme. The role involves designing, building, and configuring Palo Alto firewalls at new PoP locations, migrating and separating security policies between entities, and ensuring a secure, independent perimeter infrastructure ahead of Day 1.",
+    },
+    {
+        id: 3,
+        title: "Network Automation & Tooling Engineer",
+        location: "United Kingdom (UK)",
+        type: "Full Time",
+        joining: "Immediate Joiner",
+        experience: "8–10 Years",
+        description:
+            "We are seeking Network Automation & Tooling Engineers with 8–10 years of experience to support infrastructure separation for a large-scale corporate divestiture programme. The role involves building and operating automated pipelines to provision, validate, and maintain network infrastructure, while delivering network management, monitoring, alerting, and operational tools for both retained and divested entities.",
+    },
+    {
+        id: 4,
+        title: "Edge Networking Engineer",
+        location: "United Kingdom (UK)",
+        type: "Full Time",
+        joining: "Immediate Joiner",
+        experience: "8–10 Years",
+        description:
+            "We are seeking Edge Networking Engineers with 8–10 years of experience to support a large-scale corporate divestiture programme. The role involves designing, building, migrating, and separating Layer 2 access, distribution switching, wireless, and NAC services across office, production, and broadcast sites, ensuring clean and independent infrastructure for the retained entity ahead of Day 1.",
+    },
+    {
+        id: 5,
+        title: "Core Routing Network Engineer",
+        location: "United Kingdom (UK)",
+        type: "Full Time",
+        joining: "Immediate Joiner",
+        experience: "8–10 Years",
+        description:
+            "We are seeking Core Routing Network Engineers with 8–10 years of experience to support a large-scale corporate divestiture programme. The role involves designing, building, and migrating Layer 3 core network services, including WAN replacement, new PoP deployments, hosting interconnects, site core routing, and multicast, while completing configuration cleanup on divested-entity infrastructure ahead of Day 1.",
+    },
+    {
+        id: 6,
+        title:
+            "F5 Designer / Architect – Network Security, Load Balancing & Telecom Security",
+        location:
+            "India-Hybrid (Delhi-NCR/Pune/Bengaluru preferred)",
+        type: "Full Time",
+        joining: "Immediate Joiner",
+        experience: "10+ Years",
+        description:
+            "We are seeking a highly skilled F5 Designer/Architect with 10+ years of experience in solution design and implementation across enterprise and service provider network security environments.",
+    },
+    {
+        id: 7,
+        title: "Optical Transmission & Packet Network Engineer",
+        location: "United Kingdom (UK)",
+        type: "Full Time",
+        joining: "Immediate Joiner",
+        experience: "10+ Years",
+        description:
+            "IPGS is looking for an experienced Optical Transmission & Packet Network Engineer with 10+ years of relevant experience to join our team.",
+    },
+];
+
 
 const Careers: FC = () => {
-    const rootRef = useRef<HTMLDivElement>(null);
-    const openingsId = "ipgs-careers-openings";
 
+    const rootRef = useRef<HTMLDivElement>(null);
+
+    const openingsId =
+        "ipgs-careers-openings";
+
+    const [activeJob, setActiveJob] =
+        useState<number | null>(null);
     /* ---------- SEO ---------- */
     useEffect(() => {
         const previousTitle = document.title;
@@ -471,48 +559,367 @@ const Careers: FC = () => {
                 </div>
             </section>
 
-            {/* ================= OPENINGS ================= */}
-            <section
-                id={openingsId}
-                className="ipgs-careers-openings"
-                aria-labelledby="ipgs-careers-openings-title"
+{/* =========================================================
+    CURRENT JOB OPENINGS
+========================================================= */}
+
+<section
+    id={openingsId}
+    className="ipgs-careers-openings"
+    aria-labelledby="ipgs-careers-openings-title"
+>
+
+    <div className="container">
+
+
+        {/* =========================================
+            HEADING
+        ========================================= */}
+
+        <div className="ipgs-careers-jobs-heading">
+
+            <div
+                className="ipgs-careers-label"
+                data-reveal="up"
             >
-                <div className="container">
-                    <div className="ipgs-careers-openings-inner">
-                        <div>
-                            <div className="ipgs-careers-label" data-reveal="up">
-                                <span></span>
-                                Current opportunities
+                <span></span>
+                Current Opportunities
+            </div>
+
+
+            <div className="ipgs-careers-jobs-heading-grid">
+
+                <h2
+                    id="ipgs-careers-openings-title"
+                    data-reveal="up"
+                    style={delay(100)}
+                >
+                    Explore current opportunities at IPGS
+                </h2>
+
+
+                <p
+                    data-reveal="up"
+                    style={delay(200)}
+                >
+                    Explore our latest opportunities across
+                    network engineering, security, automation
+                    and telecom infrastructure. Find a role
+                    that matches your experience and take the
+                    next step with IPGS.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        {/* =========================================
+            JOB LIST
+        ========================================= */}
+
+        <div className="ipgs-careers-jobs-list">
+
+            {careerJobs.map((job) => {
+
+                const isOpen =
+                    activeJob === job.id;
+
+                return (
+
+                    <article
+                        key={job.id}
+                        className={`ipgs-careers-job-card ${
+                            isOpen
+                                ? "job-open"
+                                : ""
+                        }`}
+                    >
+
+
+                        {/* =========================
+                            JOB TOP
+                        ========================= */}
+
+                        <div className="ipgs-careers-job-top">
+
+                            <div className="ipgs-careers-job-main">
+
+                                <span className="ipgs-careers-job-label">
+                                    Current Opening
+                                </span>
+
+
+                                <h3>
+                                    {job.title}
+                                </h3>
+
+
+                                <div className="ipgs-careers-job-meta">
+
+
+                                    <span>
+
+                                        <i
+                                            className="ri-map-pin-line"
+                                            aria-hidden="true"
+                                        ></i>
+
+                                        {job.location}
+
+                                    </span>
+
+
+                                    <span>
+
+                                        <i
+                                            className="ri-briefcase-line"
+                                            aria-hidden="true"
+                                        ></i>
+
+                                        {job.type}
+
+                                    </span>
+
+
+                                    <span>
+
+                                        <i
+                                            className="ri-time-line"
+                                            aria-hidden="true"
+                                        ></i>
+
+                                        {job.joining}
+
+                                    </span>
+
+
+                                    <span>
+
+                                        <i
+                                            className="ri-award-line"
+                                            aria-hidden="true"
+                                        ></i>
+
+                                        {job.experience}
+
+                                    </span>
+
+
+                                </div>
+
                             </div>
 
-                            <h2
-                                id="ipgs-careers-openings-title"
-                                data-reveal="up"
-                                style={delay(100)}
+
+
+                            {/* =========================
+                                KNOW MORE
+                            ========================= */}
+
+                            <button
+                                type="button"
+                                className="ipgs-careers-job-toggle"
+                                aria-expanded={isOpen}
+                                onClick={() =>
+                                    setActiveJob(
+                                        isOpen
+                                            ? null
+                                            : job.id
+                                    )
+                                }
                             >
-                                Interested in working with IPGS?
-                            </h2>
 
-                            <p data-reveal="up" style={delay(200)}>
-                                Send us your CV and a few lines about what
-                                you'd love to work on, and we'll tell you where
-                                it could take you.
-                            </p>
-                        </div>
+                                <span>
+                                    {isOpen
+                                        ? "Close"
+                                        : "Know More"}
+                                </span>
 
-                        <div data-reveal="up" style={delay(300)}>
-                            <Link to="/contact" className="ipgs-careers-primary-btn">
-                                Enquire about opportunities
+
                                 <i
-                                    className="ri-arrow-right-up-line"
+                                    className={
+                                        isOpen
+                                            ? "ri-subtract-line"
+                                            : "ri-add-line"
+                                    }
                                     aria-hidden="true"
                                 ></i>
-                            </Link>
-                        </div>
-                    </div>
-                </div>
-            </section>
 
+                            </button>
+
+                        </div>
+
+
+
+                        {/* =========================
+                            JOB DETAILS
+                        ========================= */}
+
+                        <div className="ipgs-careers-job-details">
+
+                            <div className="ipgs-careers-job-details-inner">
+
+
+                                <div className="ipgs-careers-job-description">
+
+                                    <div className="ipgs-careers-job-detail-label">
+                                        Job Overview
+                                    </div>
+
+
+                                    <h4>
+                                        About the Role
+                                    </h4>
+
+
+                                    <p>
+                                        {job.description}
+                                    </p>
+
+                                </div>
+
+
+
+                                {/* =====================
+                                    JOB SUMMARY
+                                ===================== */}
+
+                                <div className="ipgs-careers-job-summary">
+
+
+                                    <div className="ipgs-careers-job-summary-item">
+
+                                        <span>
+                                            Location
+                                        </span>
+
+                                        <strong>
+                                            {job.location}
+                                        </strong>
+
+                                    </div>
+
+
+                                    <div className="ipgs-careers-job-summary-item">
+
+                                        <span>
+                                            Employment
+                                        </span>
+
+                                        <strong>
+                                            {job.type}
+                                        </strong>
+
+                                    </div>
+
+
+                                    <div className="ipgs-careers-job-summary-item">
+
+                                        <span>
+                                            Experience
+                                        </span>
+
+                                        <strong>
+                                            {job.experience}
+                                        </strong>
+
+                                    </div>
+
+
+                                    <div className="ipgs-careers-job-summary-item">
+
+                                        <span>
+                                            Joining
+                                        </span>
+
+                                        <strong>
+                                            {job.joining}
+                                        </strong>
+
+                                    </div>
+
+
+                                </div>
+
+
+
+                                {/* =====================
+                                    APPLY
+                                ===================== */}
+
+                                <div className="ipgs-careers-job-action">
+
+                                    <Link
+                                        to="/contact"
+                                        className="ipgs-careers-job-apply"
+                                    >
+
+                                        Apply for this role
+
+                                        <i
+                                            className="ri-arrow-right-up-line"
+                                            aria-hidden="true"
+                                        ></i>
+
+                                    </Link>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                );
+
+            })}
+
+        </div>
+
+
+
+        {/* =========================================
+            BOTTOM CTA
+        ========================================= */}
+
+        <div className="ipgs-careers-jobs-bottom">
+
+            <div>
+
+                <span>
+                    Don't see the right opportunity?
+                </span>
+
+                <p>
+                    Send us your CV and tell us what you do
+                    best. We'll be happy to discuss suitable
+                    opportunities with you.
+                </p>
+
+            </div>
+
+
+            <Link
+                to="/contact"
+                className="ipgs-careers-primary-btn"
+            >
+
+                Submit Your CV
+
+                <i
+                    className="ri-arrow-right-up-line"
+                    aria-hidden="true"
+                ></i>
+
+            </Link>
+
+        </div>
+
+    </div>
+
+</section>
             {/* ================= FINAL CTA ================= */}
             <section className="ipgs-careers-final">
                 <div className="container">

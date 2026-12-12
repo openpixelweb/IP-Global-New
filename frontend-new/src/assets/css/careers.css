@@ -1149,3 +1149,729 @@
 .ipgs-careers-page .ipgs-careers-benefit p {
     color: var(--text);
 }
+
+
+
+/* =========================================================
+   CURRENT JOB OPENINGS
+========================================================= */
+
+.ipgs-careers-openings {
+    position: relative;
+
+    padding: 100px 0;
+
+    background: #F5F8FA;
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.ipgs-careers-jobs-heading {
+    margin-bottom: 42px;
+}
+
+
+.ipgs-careers-jobs-heading-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.15fr)
+        minmax(320px, 0.85fr);
+
+    gap: 55px;
+
+    align-items: end;
+}
+
+
+.ipgs-careers-jobs-heading-grid h2 {
+    max-width: 650px;
+
+    margin: 0;
+
+    color: #0F1E2A;
+
+    font-size: 42px;
+
+    line-height: 1.2;
+
+    font-weight: 600;
+
+    letter-spacing: -1.2px;
+}
+
+
+.ipgs-careers-jobs-heading-grid p {
+    max-width: 560px;
+
+    margin: 0;
+
+    color: #5F6E78;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   JOB LIST
+========================================================= */
+
+.ipgs-careers-jobs-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 14px;
+}
+
+
+/* =========================================================
+   JOB CARD
+========================================================= */
+
+.ipgs-careers-job-card {
+    position: relative;
+
+    overflow: hidden;
+
+    background: #FFFFFF;
+
+    border: 1px solid #D9E7EE;
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.ipgs-careers-job-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 3px;
+    height: 100%;
+
+    background: #2F89B0;
+
+    transform: scaleY(0);
+
+    transform-origin: bottom;
+
+    transition:
+        transform 0.35s ease;
+}
+
+
+.ipgs-careers-job-card:hover,
+.ipgs-careers-job-card.job-open {
+    border-color:
+        rgba(47, 137, 176, 0.38);
+
+    box-shadow:
+        0 14px 35px
+        rgba(15, 30, 42, 0.08);
+}
+
+
+.ipgs-careers-job-card:hover::before,
+.ipgs-careers-job-card.job-open::before {
+    transform: scaleY(1);
+}
+
+
+/* =========================================================
+   JOB TOP
+========================================================= */
+
+.ipgs-careers-job-top {
+    position: relative;
+
+    z-index: 2;
+
+    padding: 27px 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+    background: #FFFFFF;
+}
+
+
+.ipgs-careers-job-main {
+    flex: 1;
+
+    min-width: 0;
+}
+
+
+.ipgs-careers-job-label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #2F89B0;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.4px;
+
+    text-transform: uppercase;
+}
+
+
+.ipgs-careers-job-main h3 {
+    margin: 0 0 15px;
+
+    color: #0F1E2A;
+
+    font-size: 22px;
+
+    line-height: 1.35;
+
+    font-weight: 650;
+
+    transition:
+        color 0.3s ease;
+}
+
+
+.ipgs-careers-job-card:hover
+.ipgs-careers-job-main h3,
+.ipgs-careers-job-card.job-open
+.ipgs-careers-job-main h3 {
+    color: #2F89B0;
+}
+
+
+/* =========================================================
+   JOB META
+========================================================= */
+
+.ipgs-careers-job-meta {
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 9px 18px;
+}
+
+
+.ipgs-careers-job-meta span {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    color: #5F6E78;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+
+.ipgs-careers-job-meta i {
+    color: #2F89B0;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   KNOW MORE BUTTON
+========================================================= */
+
+.ipgs-careers-job-toggle {
+    min-width: 132px;
+
+    min-height: 46px;
+
+    padding: 10px 16px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    flex-shrink: 0;
+
+    border: 1px solid #D9E7EE;
+
+    background: #FFFFFF;
+
+    color: #0F1E2A;
+
+    font-family: inherit;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        color 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+.ipgs-careers-job-toggle i {
+    color: #2F89B0;
+
+    font-size: 18px;
+}
+
+
+.ipgs-careers-job-toggle:hover,
+.ipgs-careers-job-card.job-open
+.ipgs-careers-job-toggle {
+    background: #0F1E2A;
+
+    border-color: #0F1E2A;
+
+    color: #FFFFFF;
+}
+
+
+.ipgs-careers-job-toggle:hover {
+    transform: translateY(-2px);
+}
+
+
+.ipgs-careers-job-toggle:hover i,
+.ipgs-careers-job-card.job-open
+.ipgs-careers-job-toggle i {
+    color: #5FB6D5;
+}
+
+
+/* =========================================================
+   JOB DETAILS
+========================================================= */
+
+.ipgs-careers-job-details {
+    max-height: 0;
+
+    overflow: hidden;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    background: #F5F8FA;
+
+    border-top:
+        1px solid
+        transparent;
+
+    transition:
+        max-height 0.55s ease,
+        opacity 0.3s ease,
+        visibility 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+.ipgs-careers-job-card.job-open
+.ipgs-careers-job-details {
+    max-height: 900px;
+
+    opacity: 1;
+
+    visibility: visible;
+
+    border-top-color: #D9E7EE;
+}
+
+
+/* =========================================================
+   INNER
+========================================================= */
+
+.ipgs-careers-job-details-inner {
+    padding: 0 30px;
+
+    opacity: 0;
+
+    transform:
+        translateY(-10px);
+
+    transition:
+        opacity 0.35s ease 0.08s,
+        transform 0.4s ease 0.08s,
+        padding 0.35s ease;
+}
+
+
+.ipgs-careers-job-card.job-open
+.ipgs-careers-job-details-inner {
+    padding:
+        28px
+        30px
+        30px;
+
+    opacity: 1;
+
+    transform:
+        translateY(0);
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.ipgs-careers-job-description {
+    max-width: 980px;
+}
+
+
+.ipgs-careers-job-detail-label {
+    margin-bottom: 8px;
+
+    color: #2F89B0;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.4px;
+
+    text-transform: uppercase;
+}
+
+
+.ipgs-careers-job-description h4 {
+    margin:
+        0
+        0
+        10px;
+
+    color: #0F1E2A;
+
+    font-size: 17px;
+
+    font-weight: 700;
+}
+
+
+.ipgs-careers-job-description p {
+    margin: 0;
+
+    color: #5F6E78;
+
+    font-size: 14px;
+
+    line-height: 1.85;
+}
+
+
+/* =========================================================
+   SUMMARY
+========================================================= */
+
+.ipgs-careers-job-summary {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 10px;
+
+    margin-top: 24px;
+}
+
+
+.ipgs-careers-job-summary-item {
+    padding: 15px 16px;
+
+    background: #FFFFFF;
+
+    border: 1px solid #D9E7EE;
+}
+
+
+.ipgs-careers-job-summary-item span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #5F6E78;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.7px;
+
+    text-transform: uppercase;
+}
+
+
+.ipgs-careers-job-summary-item strong {
+    display: block;
+
+    color: #0F1E2A;
+
+    font-size: 12px;
+
+    font-weight: 650;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   APPLY
+========================================================= */
+
+.ipgs-careers-job-action {
+    margin-top: 23px;
+}
+
+
+.ipgs-careers-job-apply {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 9px;
+
+    padding: 13px 19px;
+
+    background: #2F89B0;
+
+    color: #FFFFFF;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.ipgs-careers-job-apply:hover {
+    background: #256F90;
+
+    color: #FFFFFF;
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 10px 22px
+        rgba(47, 137, 176, 0.22);
+}
+
+
+.ipgs-careers-job-apply i {
+    font-size: 16px;
+
+    transition:
+        transform 0.3s ease;
+}
+
+
+.ipgs-careers-job-apply:hover i {
+    transform:
+        translate(
+            3px,
+            -3px
+        );
+}
+
+
+/* =========================================================
+   BOTTOM CTA
+========================================================= */
+
+.ipgs-careers-jobs-bottom {
+    margin-top: 35px;
+
+    padding: 25px 28px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+    background: #0F1E2A;
+}
+
+
+.ipgs-careers-jobs-bottom span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #FFFFFF;
+
+    font-size: 17px;
+
+    font-weight: 700;
+}
+
+
+.ipgs-careers-jobs-bottom p {
+    max-width: 650px;
+
+    margin: 0;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            0.68
+        );
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 991px) {
+
+    .ipgs-careers-jobs-heading-grid {
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+    }
+
+
+    .ipgs-careers-jobs-heading-grid h2 {
+        font-size: 34px;
+    }
+
+
+    .ipgs-careers-job-summary {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .ipgs-careers-jobs-bottom {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 767px) {
+
+    .ipgs-careers-openings {
+        padding: 60px 0;
+    }
+
+
+    .ipgs-careers-jobs-heading-grid h2 {
+        font-size: 29px;
+    }
+
+
+    .ipgs-careers-job-top {
+        padding:
+            22px
+            19px;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 19px;
+    }
+
+
+    .ipgs-careers-job-main h3 {
+        font-size: 19px;
+    }
+
+
+    .ipgs-careers-job-meta {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 8px;
+    }
+
+
+    .ipgs-careers-job-toggle {
+        width: 100%;
+    }
+
+
+    .ipgs-careers-job-card.job-open
+    .ipgs-careers-job-details-inner {
+        padding:
+            23px
+            19px
+            25px;
+    }
+
+
+    .ipgs-careers-job-summary {
+        grid-template-columns: 1fr;
+
+        gap: 8px;
+    }
+
+
+    .ipgs-careers-job-apply {
+        width: 100%;
+    }
+
+
+    .ipgs-careers-jobs-bottom {
+        padding:
+            22px
+            19px;
+    }
+
+}

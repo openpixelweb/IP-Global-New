@@ -178,13 +178,13 @@ const Footer = () => {
                         <ul>
 
                             <li>
-                                <Link to="#">
+                                <Link to="/services">
                                     Telecom Network Services
                                 </Link>
                             </li>
 
                             <li>
-                                <Link to="#">
+                                <Link to="/services">
                                     Operational Technology
                                 </Link>
                             </li>
@@ -194,28 +194,28 @@ const Footer = () => {
 
 
                             <li>
-                                <Link to="#">
+                                <Link to="/services">
                                     Enterprise IT Services
                                 </Link>
                             </li>
 
 
                             <li>
-                                <Link to="#">
+                                <Link to="/services">
                                     Cybersecurity
                                 </Link>
                             </li>
 
 
                             <li>
-                                <Link to="#">
+                                <Link to="/services">
                                     Infrastructure & Cloud
                                 </Link>
                             </li>
 
 
                             <li>
-                                <Link to="#">
+                                <Link to="/services">
                                     Data Centre Services
                                 </Link>
                             </li>
